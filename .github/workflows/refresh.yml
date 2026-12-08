@@ -27,7 +27,7 @@ jobs:
           import datetime as dt, email.utils, json, pathlib, re, urllib.request, urllib.parse, xml.etree.ElementTree as ET
           p=pathlib.Path('news.json')
           old=json.loads(p.read_text())
-          feeds={'Fire Engineering':'https://www.fireengineering.com/feed/','Firefighter Nation':'https://www.firefighternation.com/feed/'}
+          feeds={'Fire Engineering':'https://www.fireengineering.com/feed/','Firefighter Nation':'https://www.firefighternation.com/feed/','Firehouse':"https://www.firehouse.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22operations-training%22%7D",'Firehouse LODD':"https://www.firehouse.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22lodds%22%7D"}
           items=[]
           failures=0
           for source,url in feeds.items():
@@ -46,9 +46,9 @@ jobs:
                       try: stamp=email.utils.parsedate_to_datetime(raw)
                       except ValueError: stamp=dt.datetime.fromisoformat(raw.replace('Z','+00:00'))
                       if not stamp.tzinfo: stamp=stamp.replace(tzinfo=dt.timezone.utc)
-                      category='news'
+                      category='lodd' if source=='Firehouse LODD' and '/lodds/' in u.path else 'news'
                       if re.search(r'line.of.duty death|dies in the line of duty|\blodd\b',title,re.I): category='lodd'
-                      elif not re.search(r'\b(dead|death|dies|killed|fatal)\b',title,re.I) and re.search(r'\b(rescued|rescue worker|rescue horse|rescues|award(?:ed|s)?|promoted|named .*chief)\b',title,re.I): category='positive'
+                      elif category!='lodd' and not re.search(r'\b(dead|death|dies|killed|fatal)\b',title,re.I) and re.search(r'\b(rescued|rescue worker|rescue horse|rescues|award(?:ed|s)?|promoted|named .*chief)\b',title,re.I): category='positive'
                       found.append(dict(title=title,link=link,source=source,date=stamp.astimezone(dt.timezone.utc).isoformat(timespec='milliseconds').replace('+00:00','Z'),category=category))
                   if not found: raise ValueError('No usable entries')
                   items.extend(found)
