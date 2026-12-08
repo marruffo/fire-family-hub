@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T02:46:23.531271+00:00",
+  "updatedAt": "2026-12-08T03:42:17.961885+00:00",
   "items": [
     {
       "title": "NJ Firefighters Rescue Worker Trapped on High-Rise Scaffold",
@@ -324,6 +324,20 @@
       "category": "news"
     },
     {
+      "title": "Fla. fire lieutenant dies after medical emergency on duty",
+      "link": "https://www.firerescue1.com/line-of-duty-death-lodd/fla-fire-lieutenant-dies-after-medical-emergency-on-duty",
+      "source": "FireRescue1",
+      "date": "2026-12-02T20:01:55.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Va. FD loses fire engine to floodwater during Thanksgiving nor'easter rescues",
+      "link": "https://www.firerescue1.com/fire-apparatus/va-fd-loses-fire-engine-to-floodwater-during-thanksgiving-noreaster-rescues",
+      "source": "FireRescue1",
+      "date": "2026-12-02T20:01:07.000Z",
+      "category": "positive"
+    },
+    {
       "title": "NIOSH Investigation on Jackson Hole, WY, Fire/EMS Incident Leads to Policy Changes",
       "link": "https://www.firehouse.com/apparatus/type/aerial/news/55422425/federal-investigation-on-jackson-hole-wy-fire-ems-incident-leads-to-policy-changes",
       "source": "Firehouse",
@@ -363,20 +377,6 @@
       "link": "https://www.firerescue1.com/definitely-someone-to-look-up-to-conn-fds-first-black-female-firefighter-dies-of-job-related-cancer",
       "source": "FireRescue1",
       "date": "2026-12-01T13:56:52.000Z",
-      "category": "news"
-    },
-    {
-      "title": "New Orleans honors first responders who responded to cruise ship rescue",
-      "link": "https://www.firerescue1.com/water-rescue/new-orleans-honors-first-responders-who-responded-to-cruise-ship-rescue",
-      "source": "FireRescue1",
-      "date": "2026-12-01T12:31:11.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Powerful storm prompts flood watch, evacuations around Los Angeles",
-      "link": "https://www.firerescue1.com/emergency-management/powerful-storm-prompts-flood-watch-evacuations-around-los-angeles",
-      "source": "FireRescue1",
-      "date": "2026-12-01T11:57:58.000Z",
       "category": "news"
     },
     {
