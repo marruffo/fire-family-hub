@@ -1,4 +1,4 @@
-const KEY='fire-family-v12';
+const KEY='fire-family-v13';
 const FILES=['./','index.html','icon.svg','manifest.webmanifest','news.json'];
 const keys=new Set(FILES.map(f=>new URL(f,self.registration.scope).pathname));
 self.addEventListener('install',event=>event.waitUntil((async()=>{const cache=await caches.open(KEY);await cache.addAll(FILES.map(file=>new Request(new URL(file,self.registration.scope),{cache:'no-store'})));await self.skipWaiting()})()));
