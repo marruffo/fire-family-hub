@@ -27,7 +27,7 @@ jobs:
           import datetime as dt, email.utils, json, pathlib, re, urllib.request, urllib.parse, xml.etree.ElementTree as ET
           p=pathlib.Path('news.json')
           old=json.loads(p.read_text())
-          feeds={'Fire Engineering':'https://www.fireengineering.com/feed/','Firefighter Nation':'https://www.firefighternation.com/feed/','Firehouse':"https://www.firehouse.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22operations-training%22%7D",'Firehouse LODD':"https://www.firehouse.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22lodds%22%7D"}
+          feeds={'FireRescue1':'https://www.firerescue1.com/news.rss','Fire Engineering':'https://www.fireengineering.com/feed/','Firefighter Nation':'https://www.firefighternation.com/feed/','Firehouse':"https://www.firehouse.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22operations-training%22%7D",'Firehouse LODD':"https://www.firehouse.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22lodds%22%7D"}
           items=[]
           failures=0
           for source,url in feeds.items():
