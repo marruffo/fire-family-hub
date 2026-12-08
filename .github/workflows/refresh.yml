@@ -1,0 +1,84 @@
+name: Refresh fire news
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 5 * * *'
+      timezone: 'America/Los_Angeles'
+concurrency:
+  group: fire-family-pages
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh RSS and commit changed headlines only
+        id: refresh
+        run: |
+          python3 - <<'PY'
+          import datetime as dt, email.utils, json, pathlib, re, urllib.request, urllib.parse, xml.etree.ElementTree as ET
+          p=pathlib.Path('news.json')
+          old=json.loads(p.read_text())
+          feeds={'Fire Engineering':'https://www.fireengineering.com/feed/','Firefighter Nation':'https://www.firefighternation.com/feed/'}
+          items=[]
+          failures=0
+          for source,url in feeds.items():
+              try:
+                  req=urllib.request.Request(url,headers={'User-Agent':'FireFamilyHub/1.0 (public RSS reader)'})
+                  with urllib.request.urlopen(req, timeout=30) as response:
+                      root=ET.fromstring(response.read(4_000_000))
+                  found=[]
+                  for node in root.iter():
+                      if node.tag.split('}')[-1] not in ('item','entry'): continue
+                      fields={x.tag.split('}')[-1]: (x.get('href') or x.text or '').strip() for x in node if x.get('rel','alternate')=='alternate'}
+                      title,link=fields.get('title',''),fields.get('link','')
+                      raw=fields.get('pubDate') or fields.get('published') or fields.get('updated')
+                      u=urllib.parse.urlsplit(link)
+                      if not title or u.scheme!='https' or u.hostname!=urllib.parse.urlsplit(url).hostname or not raw: continue
+                      try: stamp=email.utils.parsedate_to_datetime(raw)
+                      except ValueError: stamp=dt.datetime.fromisoformat(raw.replace('Z','+00:00'))
+                      if not stamp.tzinfo: stamp=stamp.replace(tzinfo=dt.timezone.utc)
+                      category='news'
+                      if re.search(r'line.of.duty death|dies in the line of duty|\blodd\b',title,re.I): category='lodd'
+                      elif not re.search(r'\b(dead|death|dies|killed|fatal)\b',title,re.I) and re.search(r'\b(rescued|rescue worker|rescue horse|rescues|award(?:ed|s)?|promoted|named .*chief)\b',title,re.I): category='positive'
+                      found.append(dict(title=title,link=link,source=source,date=stamp.astimezone(dt.timezone.utc).isoformat(timespec='milliseconds').replace('+00:00','Z'),category=category))
+                  if not found: raise ValueError('No usable entries')
+                  items.extend(found)
+                  print(source, len(found))
+              except Exception as exc:
+                  failures+=1
+                  print('Feed failed:',source,str(exc))
+                  items.extend(x for x in old['items'] if x['source']==source)
+          if failures==len(feeds): raise SystemExit('No feed refreshed; keeping last known data')
+          items=sorted({x['link']:x for x in items}.values(),key=lambda x:(x['date'],x['link']),reverse=True)
+          if items!=old['items']:
+              p.write_text(json.dumps(dict(updatedAt=dt.datetime.now(dt.timezone.utc).isoformat(),items=items),ensure_ascii=False,indent=2)+'\n')
+          PY
+          if ! git diff --quiet -- news.json; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add -- news.json
+            git commit -m 'Refresh fire news snapshot'
+            git push origin HEAD:main
+            echo 'changed=true' >> "$GITHUB_OUTPUT"
+          fi
+      - name: Stage public files
+        if: steps.refresh.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        run: |
+          mkdir public
+          cp index.html icon.svg manifest.webmanifest sw.js news.json public/
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.refresh.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        with:
+          path: public
+      - uses: actions/deploy-pages@v4
+        id: deploy
+        if: steps.refresh.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
