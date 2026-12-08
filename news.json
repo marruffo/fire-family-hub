@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T02:12:27.007056+00:00",
+  "updatedAt": "2026-12-08T02:14:44.189897+00:00",
   "items": [
     {
       "title": "NJ Firefighters Rescue Worker Trapped on High-Rise Scaffold",
@@ -7,6 +7,20 @@
       "source": "Fire Engineering",
       "date": "2026-12-07T21:29:07.000Z",
       "category": "positive"
+    },
+    {
+      "title": "‘Someone is going to have to talk about fight club': Over 500 discovered at fight club in Mass. warehouse after EMS call",
+      "link": "https://www.firerescue1.com/mass-gatherings/someone-is-going-to-have-to-talk-about-fight-club-over-500-discovered-at-fight-club-in-mass-warehouse-after-ems-call",
+      "source": "FireRescue1",
+      "date": "2026-12-07T20:51:00.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Mo. city officials weigh ending shared ambulance service agreement",
+      "link": "https://www.firerescue1.com/mutual-and-automatic-aid/mo-city-officials-weigh-ending-shared-ambulance-service-agreement",
+      "source": "FireRescue1",
+      "date": "2026-12-07T20:50:00.000Z",
+      "category": "news"
     },
     {
       "title": "Why Firefighters Are Walking Away: Leadership, Well-Being, and the Firehouse Reality",
@@ -58,6 +72,13 @@
       "category": "news"
     },
     {
+      "title": "Fla. firefighters fired over alleged bug zapper hazing reinstated",
+      "link": "https://www.firerescue1.com/labor-and-union-issues/fla-firefighters-fired-over-alleged-bug-zapper-hazing-reinstated",
+      "source": "FireRescue1",
+      "date": "2026-12-07T15:05:54.000Z",
+      "category": "news"
+    },
+    {
       "title": "Two Dead, Others Hurt in Four-Alarm Fire in Allentown, PA",
       "link": "https://www.firehouse.com/community-risk/investigation-equipment/video/55423338/two-dead-in-four-alarm-fire-in-allentown-pa",
       "source": "Firehouse",
@@ -69,6 +90,13 @@
       "link": "https://www.firehouse.com/community-risk/investigation-equipment/video/55423330/resident-leaping-from-house-fire-lands-on-lynn-ma-firefighter",
       "source": "Firehouse",
       "date": "2026-12-07T14:03:51.000Z",
+      "category": "news"
+    },
+    {
+      "title": "$45K keeps Ohio FD funded after staffing cut to 2 per shift",
+      "link": "https://www.firerescue1.com/legislation-funding/45k-keeps-ohio-fd-funded-after-staffing-cut-to-2-per-shift",
+      "source": "FireRescue1",
+      "date": "2026-12-07T13:50:43.000Z",
       "category": "news"
     },
     {
@@ -97,6 +125,20 @@
       "link": "https://www.fireengineering.com/fire-safety/after-92-died-in-nyc-fires-this-year-fdny-to-launch-warning-signs-campaign-for-winter/",
       "source": "Fire Engineering",
       "date": "2026-12-07T12:16:32.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Person jumps from second floor onto firefighter at Mass. house fire",
+      "link": "https://www.firerescue1.com/search-rescue/person-jumps-from-second-floor-onto-firefighter-at-mass-house-fire",
+      "source": "FireRescue1",
+      "date": "2026-12-07T11:50:36.000Z",
+      "category": "news"
+    },
+    {
+      "title": "FDNY launches Li-ion battery warning campaign as fire deaths reach 92 this year",
+      "link": "https://www.firerescue1.com/lithium-ion-battery-fires/fdny-launches-li-ion-battery-warning-campaign-as-fire-deaths-reach-92-this-year",
+      "source": "FireRescue1",
+      "date": "2026-12-07T11:02:58.000Z",
       "category": "news"
     },
     {
@@ -142,6 +184,20 @@
       "category": "news"
     },
     {
+      "title": "Winners announced in 2026 NFFF, Darley Thought Leadership Essay Contest",
+      "link": "https://www.firerescue1.com/winners-announced-in-2026-nfff-darley-thought-leadership-essay-contest",
+      "source": "FireRescue1",
+      "date": "2026-12-07T02:48:58.000Z",
+      "category": "news"
+    },
+    {
+      "title": "L.A. County supervisors move to explore fire control district to fund WUI hardening",
+      "link": "https://www.firerescue1.com/wildfire-and-wildland-urban-interface/l-a-county-supervisors-move-to-explore-fire-control-district-to-fund-wui-hardening",
+      "source": "FireRescue1",
+      "date": "2026-12-06T17:00:00.000Z",
+      "category": "news"
+    },
+    {
       "title": "Two People Rescued from Balcony as CT Firefighters Battle fire",
       "link": "https://www.firefighternation.com/firerescue/two-people-rescued-from-balcony-as-ct-firefighters-battle-fire/",
       "source": "Firefighter Nation",
@@ -163,6 +219,20 @@
       "category": "news"
     },
     {
+      "title": "Man who started Calif. Park Fire sentenced to 34 years to life in prison",
+      "link": "https://www.firerescue1.com/Arson-Investigation/man-who-started-calif-park-fire-sentenced-to-34-years-to-life-in-prison",
+      "source": "FireRescue1",
+      "date": "2026-12-06T13:00:00.000Z",
+      "category": "news"
+    },
+    {
+      "title": "FSRI releases film on Lahaina wildfires and Hawaii's response",
+      "link": "https://www.firerescue1.com/wildfire-and-wildland-urban-interface/fsri-releases-film-on-lahaina-wildfires-and-hawaiis-response",
+      "source": "FireRescue1",
+      "date": "2026-12-05T23:33:24.000Z",
+      "category": "news"
+    },
+    {
       "title": "Fire Truck on the Way to Call in FL Struck a Pedestrian, Officials Say",
       "link": "https://www.firefighternation.com/fire-leadership/fire-truck-on-the-way-to-call-in-fl-struck-a-pedestrian-officials-say/",
       "source": "Firefighter Nation",
@@ -177,10 +247,24 @@
       "category": "positive"
     },
     {
+      "title": "Pa. fire chief who helped lead Flight 93, mine rescue responses to step down after 45 years",
+      "link": "https://www.firerescue1.com/fire-chief/pa-fire-chief-who-helped-lead-flight-93-mine-rescue-responses-to-step-down-after-45-years",
+      "source": "FireRescue1",
+      "date": "2026-12-05T17:00:00.000Z",
+      "category": "news"
+    },
+    {
       "title": "Firefighters Unable to Locate House Fire That Killed Cumberland County, PA, Couple",
       "link": "https://www.firehouse.com/operations-training/news/55423296/firefighters-unable-to-locate-house-fire-that-killed-cumberland-county-pa-couple",
       "source": "Firehouse",
       "date": "2026-12-05T12:58:19.000Z",
+      "category": "news"
+    },
+    {
+      "title": "First Due named to Deloitte’s 2026 Technology Fast 500 for the second consecutive year",
+      "link": "https://www.firerescue1.com/fire-products/Fire-Software/first-due-named-to-deloittes-2026-technology-fast-500-for-the-second-consecutive-year",
+      "source": "FireRescue1",
+      "date": "2026-12-04T16:01:37.000Z",
       "category": "news"
     },
     {
@@ -205,6 +289,13 @@
       "category": "news"
     },
     {
+      "title": "Cleaner Station Air: How Three Indiana Departments Are Taking Action",
+      "link": "https://www.firerescue1.com/fire-products/vehicle-equipment/exhaust-removal-systems/cleaner-station-air-how-three-indiana-departments-are-taking-action",
+      "source": "FireRescue1",
+      "date": "2026-12-04T03:01:08.000Z",
+      "category": "news"
+    },
+    {
       "title": "Off-duty Connecticut Firefighters Returning from Extrication Class Rescue Two from Burning SUV",
       "link": "https://www.firehouse.com/operations-training/video/55422800/off-duty-connecticut-firefighters-returning-from-extrication-class-rescue-two-from-burning-suv",
       "source": "Firehouse",
@@ -217,6 +308,34 @@
       "source": "Firehouse",
       "date": "2026-12-03T14:16:03.000Z",
       "category": "news"
+    },
+    {
+      "title": "Conn. union faults city over staffing after fatal fire",
+      "link": "https://www.firerescue1.com/fire-service-staffing/conn-union-faults-city-over-staffing-after-fatal-fire",
+      "source": "FireRescue1",
+      "date": "2026-12-03T12:36:01.000Z",
+      "category": "news"
+    },
+    {
+      "title": "$1M donation helps Ill. FD open expanded, renovated fire station with four new apparatus bays",
+      "link": "https://www.firerescue1.com/station-design/1m-donation-helps-ohio-fd-open-expanded-renovated-fire-station-with-four-new-apparatus-bays",
+      "source": "FireRescue1",
+      "date": "2026-12-03T11:57:23.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Fla. fire lieutenant dies after medical emergency on duty",
+      "link": "https://www.firerescue1.com/line-of-duty-death-lodd/fla-fire-lieutenant-dies-after-medical-emergency-on-duty",
+      "source": "FireRescue1",
+      "date": "2026-12-02T20:01:55.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Va. FD loses fire engine to floodwater during Thanksgiving nor'easter rescues",
+      "link": "https://www.firerescue1.com/fire-apparatus/va-fd-loses-fire-engine-to-floodwater-during-thanksgiving-noreaster-rescues",
+      "source": "FireRescue1",
+      "date": "2026-12-02T20:01:07.000Z",
+      "category": "positive"
     },
     {
       "title": "NIOSH Investigation on Jackson Hole, WY, Fire/EMS Incident Leads to Policy Changes",
@@ -233,6 +352,13 @@
       "category": "positive"
     },
     {
+      "title": "'I never saw an ounce of compassion for this patient': Ky. firefighter fired over elderly patient's fall at hospital",
+      "link": "https://www.firerescue1.com/legal/i-never-saw-an-ounce-of-compassion-for-this-patient-ky-firefighter-fired-over-elderly-patients-fall-at-hospital",
+      "source": "FireRescue1",
+      "date": "2026-12-02T11:49:10.000Z",
+      "category": "news"
+    },
+    {
       "title": "Arson Suspect Nabbed after Rooftop Standoff at Old Tucson, AZ, Studio Property",
       "link": "https://www.firehouse.com/community-risk/investigation-equipment/video/55422139/arson-suspect-nabbed-after-rooftop-standoff-at-old-tucson-az",
       "source": "Firehouse",
@@ -244,6 +370,13 @@
       "link": "https://www.firehouse.com/community-risk/investigation-equipment/video/55422104/response-time-to-deadly-long-county-ga-house-fire-concerns-residents",
       "source": "Firehouse",
       "date": "2026-12-01T15:00:24.000Z",
+      "category": "news"
+    },
+    {
+      "title": "'Definitely someone to look up to': Conn. FD's first Black female firefighter dies of job-related cancer",
+      "link": "https://www.firerescue1.com/definitely-someone-to-look-up-to-conn-fds-first-black-female-firefighter-dies-of-job-related-cancer",
+      "source": "FireRescue1",
+      "date": "2026-12-01T13:56:52.000Z",
       "category": "news"
     },
     {
@@ -317,6 +450,20 @@
       "category": "news"
     },
     {
+      "title": "BRINC Drones Launches New iOS App to Improve First Responder Situational Awareness",
+      "link": "https://www.firerescue1.com/fire-products/drones/brinc-drones-launches-new-ios-app-to-improve-first-responder-situational-awareness",
+      "source": "FireRescue1",
+      "date": "2026-11-18T19:39:04.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Election day 2026: The votes are in. The EMS challenges haven't changed.",
+      "link": "https://www.firerescue1.com/legislation-funding/election-day-2026-the-votes-are-in-the-ems-challenges-havent-changed",
+      "source": "FireRescue1",
+      "date": "2026-11-09T15:17:13.000Z",
+      "category": "news"
+    },
+    {
       "title": "Adrian, OR, Fire Chief Collapses, Dies at Crash Scene",
       "link": "https://www.firehouse.com/lodds/video/55417419/adrian-or-fir-chief-collapses-dies-at-crash-scene",
       "source": "Firehouse LODD",
@@ -329,6 +476,27 @@
       "source": "Firehouse LODD",
       "date": "2026-11-08T09:27:59.000Z",
       "category": "lodd"
+    },
+    {
+      "title": "Operative IQ and Signifi partner to bring intelligent resource management to EMS agencies",
+      "link": "https://www.firerescue1.com/fire-products/Fire-Software/operative-iq-and-signifi-partner-to-bring-intelligent-resource-management-to-ems-agencies",
+      "source": "FireRescue1",
+      "date": "2026-11-06T15:47:52.000Z",
+      "category": "news"
+    },
+    {
+      "title": "AFG grant assistance: Prepare before the application opens",
+      "link": "https://www.firerescue1.com/fire-products/vehicle-equipment/exhaust-removal-systems/afg-grant-assistance-prepare-before-the-application-opens",
+      "source": "FireRescue1",
+      "date": "2026-11-06T15:34:25.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Dallas unifies police and fire operations with Mark43",
+      "link": "https://www.firerescue1.com/fire-products/software/cad/dallas-unifies-police-and-fire-operations-with-mark43",
+      "source": "FireRescue1",
+      "date": "2026-11-06T14:23:09.000Z",
+      "category": "news"
     },
     {
       "title": "Update: Raft River, ID, Firefighter Killed in Rig Crash Identified",
@@ -352,6 +520,13 @@
       "category": "lodd"
     },
     {
+      "title": "First Due delivers NERIS V1.5 reporting capabilities from day 1 to keep fire departments current with the latest reporting standards",
+      "link": "https://www.firerescue1.com/fire-products/Fire-Software/first-due-delivers-neris-v1-5-reporting-capabilities-from-day-1-to-keep-fire-departments-current-with-the-latest-reporting-standards",
+      "source": "FireRescue1",
+      "date": "2026-11-02T19:56:37.000Z",
+      "category": "news"
+    },
+    {
       "title": "Rutland-Dundee, IL, Firefighter Dies After Collapsing During Training Last Week",
       "link": "https://www.firehouse.com/lodds/news/55414249/rutland-dundee-il-firefighter-dies-after-collapsing-during-training-last-week",
       "source": "Firehouse LODD",
@@ -364,6 +539,13 @@
       "source": "Firehouse LODD",
       "date": "2026-10-19T12:20:16.000Z",
       "category": "lodd"
+    },
+    {
+      "title": "The fire service is a top career path for young people – they just don’t know it",
+      "link": "https://www.firerescue1.com/recruitment/articles/the-fire-service-is-a-top-career-path-for-young-people-they-just-dont-know-it-jJe9C3LidaefX9go/",
+      "source": "FireRescue1",
+      "date": "2026-10-14T16:20:00.000Z",
+      "category": "news"
     },
     {
       "title": "Buckholts, TX, Firefighter Killed in Rollover Crash while Responding",
@@ -490,6 +672,34 @@
       "source": "Firehouse LODD",
       "date": "2026-08-13T12:59:21.000Z",
       "category": "lodd"
+    },
+    {
+      "title": "‘Who Likes Who’ mutual aid: We must stop this pervasive problem",
+      "link": "https://www.firerescue1.com/mutual-aid/who-likes-who-mutual-aid-we-must-stop-this-pervasive-problem",
+      "source": "FireRescue1",
+      "date": "2026-05-13T16:52:00.000Z",
+      "category": "news"
+    },
+    {
+      "title": "No gray area: The EMT photo that could end a career — and spark massive liability",
+      "link": "https://www.firerescue1.com/legal/no-gray-area-the-emt-photo-that-could-end-a-career-and-spark-massive-liability",
+      "source": "FireRescue1",
+      "date": "2026-05-06T14:46:30.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Firefighter exodus: A roundup of mass resignations",
+      "link": "https://www.firerescue1.com/leadership/firefighter-exodus-a-roundup-of-mass-resignations",
+      "source": "FireRescue1",
+      "date": "2026-04-06T22:04:39.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Pediatric ED readiness guidance could save thousands of lives — and EMS has a role to play",
+      "link": "https://www.firerescue1.com/fire-based-ems/pediatric-ed-readiness-guidance-could-save-thousands-of-lives-and-ems-has-a-role-to-play",
+      "source": "FireRescue1",
+      "date": "2026-02-17T15:09:27.000Z",
+      "category": "news"
     }
   ]
 }
