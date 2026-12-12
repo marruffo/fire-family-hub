@@ -1,6 +1,139 @@
 {
-  "updatedAt": "2026-12-11T06:36:41.443353+00:00",
+  "updatedAt": "2026-12-12T06:33:46.969758+00:00",
   "items": [
+    {
+      "title": "Historic 170-Year-Old CA Train Depot Heavily Damaged By Fire",
+      "link": "https://www.firefighternation.com/news/historic-170-year-old-ca-train-depot-heavily-damaged-by-fire/",
+      "source": "Firefighter Nation",
+      "date": "2026-12-11T19:51:14.000Z",
+      "category": "news"
+    },
+    {
+      "title": "NIOSH Urges Crew Resource Management after D.C. Firefighter Struck by Tiller",
+      "link": "https://www.firehouse.com/apparatus/type/aerial/news/55424577/niosh-urges-crew-resource-management-after-dc-firefighter-hit-by-tiller",
+      "source": "Firehouse",
+      "date": "2026-12-11T15:47:19.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Greenville (TX) Firefighter Recognized for Training, Community Service",
+      "link": "https://www.firefighternation.com/news/greenville-tx-firefighter-recognized-for-training-community-service/",
+      "source": "Firefighter Nation",
+      "date": "2026-12-11T15:46:41.000Z",
+      "category": "news"
+    },
+    {
+      "title": "FL Counties Look at New Fees to Pay for Firefighters, Parks",
+      "link": "https://www.firefighternation.com/finance/fl-counties-look-at-new-fees-to-pay-for-firefighters-parks/",
+      "source": "Firefighter Nation",
+      "date": "2026-12-11T15:29:44.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Should Firefighters Trust ChatGPT With Their Diet?",
+      "link": "https://www.firefighternation.com/health-wellness/should-firefighters-trust-chatgpt-with-their-diet/",
+      "source": "Firefighter Nation",
+      "date": "2026-12-11T14:55:18.000Z",
+      "category": "news"
+    },
+    {
+      "title": "11 FDNY firefighters injured when fire engine, ladder truck collide",
+      "link": "https://www.firerescue1.com/apparatus-crash/11-fdny-firefighters-injured-when-fire-engine-ladder-truck-collide",
+      "source": "FireRescue1",
+      "date": "2026-12-11T13:19:51.000Z",
+      "category": "news"
+    },
+    {
+      "title": "NIOSH: Missing confirmation between the driver and tiller operator before D.C. firefighter's injury",
+      "link": "https://www.firerescue1.com/niosh/niosh-missing-confirmation-between-the-driver-and-tiller-operator-before-d-c-firefighters-injury",
+      "source": "FireRescue1",
+      "date": "2026-12-11T12:59:21.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Miami-Dade fire chief urges lawmakers to act on Amendment 3 revenue loss",
+      "link": "https://www.firerescue1.com/fire-chief/miami-dade-fire-chief-urges-lawmakers-to-act-on-amendment-3-revenue-loss",
+      "source": "FireRescue1",
+      "date": "2026-12-11T12:00:00.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Cleveland Officials Move Funds to Cover Fire, EMS Budgets",
+      "link": "https://www.firehouse.com/operations-training/news/55424554/cleveland-officials-move-funds-to-cover-fire-ems-budgets",
+      "source": "Firehouse",
+      "date": "2026-12-11T11:19:43.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Fire Injures Three at NYC High-Rise That Partially Collapsed in July",
+      "link": "https://www.fireengineering.com/firefighting/fire-injures-three-at-nyc-high-rise-that-partially-collapsed-in-july/",
+      "source": "Fire Engineering",
+      "date": "2026-12-11T10:43:33.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Three Hospitalized After Welding Explosion at TX Apartment Building",
+      "link": "https://www.fireengineering.com/firefighting/three-hospitalized-after-welding-explosion-at-tx-apartment-building/",
+      "source": "Fire Engineering",
+      "date": "2026-12-11T10:37:31.000Z",
+      "category": "news"
+    },
+    {
+      "title": "The $2 Million Fire Truck Sparks an Antitrust Fight",
+      "link": "https://www.fireengineering.com/fire-apparatus/the-2-million-fire-truck-sparks-an-antitrust-fight/",
+      "source": "Fire Engineering",
+      "date": "2026-12-11T10:29:22.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Methane Detectors Can Alert Residents to Gas Leaks. Why Hasn’t TX Adopted Them?",
+      "link": "https://www.fireengineering.com/fire-safety/methane-detectors-can-alert-residents-to-gas-leaks-why-hasnt-tx-adopted-them/",
+      "source": "Fire Engineering",
+      "date": "2026-12-11T10:27:17.000Z",
+      "category": "news"
+    },
+    {
+      "title": "LAFD firefighter charged with kidnapping unhoused woman for sexual assault",
+      "link": "https://www.firerescue1.com/legal/lafd-firefighter-charged-with-kidnapping-unhoused-woman-for-sexual-assault",
+      "source": "FireRescue1",
+      "date": "2026-12-11T10:13:59.000Z",
+      "category": "news"
+    },
+    {
+      "title": "PA County Seeks Proposals for Data Center Emergency Response Assessment",
+      "link": "https://www.fireengineering.com/fire-safety/pa-county-seeks-proposals-for-data-center-emergency-response-assessment/",
+      "source": "Fire Engineering",
+      "date": "2026-12-11T09:46:00.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Fire That Destroyed ND Mobile Home Caused by Lithium Ion Batteries",
+      "link": "https://www.fireengineering.com/firefighting/fire-that-destroyed-nd-mobile-home-caused-by-lithium-ion-batteries/",
+      "source": "Fire Engineering",
+      "date": "2026-12-11T09:30:00.000Z",
+      "category": "news"
+    },
+    {
+      "title": "IL Village Appoints New Chief of Public Safety Department",
+      "link": "https://www.fireengineering.com/firefighting/fire-leadership/il-village-appoints-new-chief-of-public-safety-department/",
+      "source": "Fire Engineering",
+      "date": "2026-12-11T06:32:00.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Tower Ladders: Rescue and Removal",
+      "link": "https://www.fireengineering.com/firefighting/tower-ladders-rescue-and-removal/",
+      "source": "Fire Engineering",
+      "date": "2026-12-11T06:00:00.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Firefighter Survival, Mayday Preparedness and Suicide Prevention with Joseph Minehan",
+      "link": "https://www.fireengineering.com/firefighting/firefighter-health/firefighter-survival-mayday-preparedness-and-suicide-prevention-with-joseph-minehan/",
+      "source": "Fire Engineering",
+      "date": "2026-12-11T02:36:00.000Z",
+      "category": "news"
+    },
     {
       "title": "Report: Netherlands Hydrogen Pipeline Fire May Have Been Started Deliberately",
       "link": "https://www.fireengineering.com/fire-safety/report-netherlands-hydrogen-pipeline-fire-may-have-been-started-deliberately/",
@@ -20,13 +153,6 @@
       "link": "https://www.firerescue1.com/legislation-funding/calif-fire-chief-outlines-plan-to-bring-paramedics-to-fire-stations-after-funding-measure-passes",
       "source": "FireRescue1",
       "date": "2026-12-10T20:55:00.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Boss: An Alternative View",
-      "link": "https://www.fireengineering.com/firefighting/fire-leadership/fire-service-boss-an-alternative-view/",
-      "source": "Fire Engineering",
-      "date": "2026-12-10T20:49:04.000Z",
       "category": "news"
     },
     {
@@ -86,13 +212,6 @@
       "category": "news"
     },
     {
-      "title": "Huge San Jose (CA) Warehouse Fire Began in Cabinet Store",
-      "link": "https://www.fireengineering.com/firefighting/huge-san-jose-ca-warehouse-fire-began-in-cabinet-store/",
-      "source": "Fire Engineering",
-      "date": "2026-12-10T12:35:25.000Z",
-      "category": "news"
-    },
-    {
       "title": "MI Fire Department Forced to Close Companies After Township Rejects OT Request",
       "link": "https://www.firefighternation.com/fire-leadership/management/mi-fire-department-forced-to-close-companies-after-township-rejects-ot-request/",
       "source": "Firefighter Nation",
@@ -128,45 +247,10 @@
       "category": "news"
     },
     {
-      "title": "Kan. county adds second ambulance to city that had only one for 30 years",
-      "link": "https://www.firerescue1.com/fire-based-ems/kan-county-adds-second-ambulance-to-city-that-had-only-one-for-30-years",
-      "source": "FireRescue1",
-      "date": "2026-12-10T11:00:00.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Woman Critically Injured in Kansas City (MO) House Fire. City’s Dangerous Buildings Staff Is Called",
-      "link": "https://www.fireengineering.com/firefighting/woman-critically-injured-in-kansas-city-mo-house-fire-citys-dangerous-buildings-staff-is-called/",
-      "source": "Fire Engineering",
-      "date": "2026-12-10T10:12:58.000Z",
-      "category": "news"
-    },
-    {
-      "title": "One Dead, One Injured in OH House Fire",
-      "link": "https://www.fireengineering.com/firefighting/one-dead-one-injured-in-oh-house-fire/",
-      "source": "Fire Engineering",
-      "date": "2026-12-10T10:06:35.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Two Injured by Explosion at NC Apartment",
-      "link": "https://www.fireengineering.com/firefighting/two-injured-by-explosion-at-nc-apartment/",
-      "source": "Fire Engineering",
-      "date": "2026-12-10T10:03:25.000Z",
-      "category": "news"
-    },
-    {
-      "title": "MI Fire Department Forced to Close Companies After Township Rejects OT Request",
-      "link": "https://www.fireengineering.com/firefighting/mi-fire-department-forced-to-close-companies-after-township-rejects-ot-request/",
-      "source": "Fire Engineering",
-      "date": "2026-12-10T09:24:00.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Four Injured in Overnight Fire at CA Apartment Complex",
-      "link": "https://www.fireengineering.com/firefighting/four-injured-in-overnight-fire-at-ca-apartment-complex/",
-      "source": "Fire Engineering",
-      "date": "2026-12-10T09:07:00.000Z",
+      "title": "Bitter to Brass: Better Conversations",
+      "link": "https://www.firefighternation.com/fire-leadership/career-development/bitter-to-brass-better-conversations/",
+      "source": "Firefighter Nation",
+      "date": "2026-12-10T09:55:00.000Z",
       "category": "news"
     },
     {
@@ -177,80 +261,10 @@
       "category": "news"
     },
     {
-      "title": "Frontline Communications Delivers a Mobile Command Unit to Howard County (MD)",
-      "link": "https://www.fireengineering.com/industry-news/frontline-communications-delivers-a-mobile-command-unit-to-howard-county-md/",
-      "source": "Fire Engineering",
-      "date": "2026-12-10T07:11:00.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Seasonal Affective Disorder, Holiday Stress, and Firefighter Mental Health",
-      "link": "https://www.firefighternation.com/health-wellness/firefighter-mental-health/aps-radio-seasonal-affective-disorder-holiday-stress-and-firefighter-mental-health/",
-      "source": "Firefighter Nation",
-      "date": "2026-12-10T05:31:00.000Z",
-      "category": "news"
-    },
-    {
-      "title": "CA Fire Department Appoints Interim Fire Chief After Current Leader Retires",
-      "link": "https://www.fireengineering.com/firefighting/fire-leadership/ca-fire-department-appoints-interim-fire-chief-after-current-leader-retires/",
-      "source": "Fire Engineering",
-      "date": "2026-12-10T05:27:00.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Ky. county unveils new fire plan amid criminal investigation into volunteer departments' spending",
-      "link": "https://www.firerescue1.com/fire-department-management/ky-county-unveils-new-fire-plan-amid-criminal-investigation-into-volunteer-departments-spending",
-      "source": "FireRescue1",
-      "date": "2026-12-09T20:51:00.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Calif. council adds another $10K to finish fire station remodel",
-      "link": "https://www.firerescue1.com/station-design/calif-council-adds-another-10k-to-finish-fire-station-remodel",
-      "source": "FireRescue1",
-      "date": "2026-12-09T20:50:00.000Z",
-      "category": "news"
-    },
-    {
-      "title": "The Officer’s Guide to Mental Health: Building a Resilient Crew Before Crisis Hits",
-      "link": "https://www.firefighternation.com/health-wellness/firefighter-mental-health/the-officers-guide-to-mental-health-building-a-resilient-crew-before-crisis-hits/",
-      "source": "Firefighter Nation",
-      "date": "2026-12-09T19:19:17.000Z",
-      "category": "news"
-    },
-    {
       "title": "fire department interagency hostile-event preparedness",
       "link": "https://www.firehouse.com/operations-training/article/55423952/hostile-event-preparedness-building-readiness-before-and-after",
       "source": "Firehouse",
       "date": "2026-12-09T18:39:31.000Z",
-      "category": "news"
-    },
-    {
-      "title": "MA Man Becomes Trapped After Running from Police, Rescued by Firefighters",
-      "link": "https://www.firefighternation.com/news/ma-man-becomes-trapped-after-running-from-police-rescued-by-firefighters/",
-      "source": "Firefighter Nation",
-      "date": "2026-12-09T18:04:24.000Z",
-      "category": "positive"
-    },
-    {
-      "title": "Haverhill (MA) Fire Department Gives Boys and Girls Club a Warm Embrace",
-      "link": "https://www.firefighternation.com/lifestyle/firefighter-life/haverhill-ma-fire-department-gives-boys-and-girls-club-a-warm-embrace/",
-      "source": "Firefighter Nation",
-      "date": "2026-12-09T17:43:20.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Some Pulaski (KY) Volunteer Fire Departments Under Criminal Investigation",
-      "link": "https://www.firefighternation.com/finance/some-pulaski-ky-volunteer-fire-departments-under-criminal-investigation/",
-      "source": "Firefighter Nation",
-      "date": "2026-12-09T17:40:18.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Fla.'s Amendment 3: What the property tax change means for fire departments",
-      "link": "https://www.firerescue1.com/legislation-funding/fla-s-amendment-3-what-the-property-tax-change-means-for-fire-departments",
-      "source": "FireRescue1",
-      "date": "2026-12-09T15:58:12.000Z",
       "category": "news"
     },
     {
@@ -338,6 +352,34 @@
       "category": "news"
     },
     {
+      "title": "Man who started Calif. Park Fire sentenced to 34 years to life in prison",
+      "link": "https://www.firerescue1.com/Arson-Investigation/man-who-started-calif-park-fire-sentenced-to-34-years-to-life-in-prison",
+      "source": "FireRescue1",
+      "date": "2026-12-06T13:00:00.000Z",
+      "category": "news"
+    },
+    {
+      "title": "FSRI releases film on Lahaina wildfires and Hawaii's response",
+      "link": "https://www.firerescue1.com/wildfire-and-wildland-urban-interface/fsri-releases-film-on-lahaina-wildfires-and-hawaiis-response",
+      "source": "FireRescue1",
+      "date": "2026-12-05T23:33:24.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Pa. fire chief who helped lead Flight 93, mine rescue responses to step down after 45 years",
+      "link": "https://www.firerescue1.com/fire-chief/pa-fire-chief-who-helped-lead-flight-93-mine-rescue-responses-to-step-down-after-45-years",
+      "source": "FireRescue1",
+      "date": "2026-12-05T17:00:00.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Inside a Conn. 911 center: Dispatchers handle AI tools and calls they can't shake",
+      "link": "https://www.firerescue1.com/911-and-dispatch/inside-a-conn-911-center-dispatchers-handle-ai-tools-and-calls-they-cant-shake",
+      "source": "FireRescue1",
+      "date": "2026-12-05T13:00:00.000Z",
+      "category": "news"
+    },
+    {
       "title": "Firefighters Unable to Locate House Fire That Killed Cumberland County, PA, Couple",
       "link": "https://www.firehouse.com/operations-training/news/55423296/firefighters-unable-to-locate-house-fire-that-killed-cumberland-county-pa-couple",
       "source": "Firehouse",
@@ -345,10 +387,10 @@
       "category": "news"
     },
     {
-      "title": "Pa. assistant fire chief resigns after suspension over driving another FD's engine to fire",
-      "link": "https://www.firerescue1.com/fire-chief/pa-assistant-fire-chief-resigns-after-suspension-over-driving-another-fds-engine-to-fire",
+      "title": "Union leaders demand Conn. officials staff third station after fatal fire, citing rejected SAFER grant",
+      "link": "https://www.firerescue1.com/labor-and-union-issues/union-leaders-demand-conn-officials-staff-third-station-after-fatal-fire-citing-rejected-safer-grant",
       "source": "FireRescue1",
-      "date": "2026-12-04T20:32:36.000Z",
+      "date": "2026-12-05T11:07:55.000Z",
       "category": "news"
     },
     {
@@ -373,45 +415,10 @@
       "category": "news"
     },
     {
-      "title": "'No sense of urgency': Ohio firefighter reports describe chaotic response during LODD",
-      "link": "https://www.firerescue1.com/fireground-operations/no-sense-of-urgency-ohio-firefighter-reports-describe-chaotic-response-during-lodd",
-      "source": "FireRescue1",
-      "date": "2026-12-04T11:52:17.000Z",
-      "category": "lodd"
-    },
-    {
-      "title": "New Mich. mayor reinstates fired fire chief",
-      "link": "https://www.firerescue1.com/fire-chief/new-mich-mayor-reinstates-fired-fire-chief",
-      "source": "FireRescue1",
-      "date": "2026-12-04T11:32:07.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Off-duty Conn. firefighters rescue crash victim after training",
-      "link": "https://www.firerescue1.com/off-duty/off-duty-conn-firefighters-rescue-crash-victim-after-training",
-      "source": "FireRescue1",
-      "date": "2026-12-04T11:03:45.000Z",
-      "category": "news"
-    },
-    {
       "title": "Dozens of Fire Hydrants Stolen in California Cities",
       "link": "https://www.firehouse.com/operations-training/news/55423032/dozens-of-fire-hydrants-stolen-in-california-communities",
       "source": "Firehouse",
       "date": "2026-12-04T10:54:30.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Photo of the Week: OKC apartment fire 'hot wash'",
-      "link": "https://www.firerescue1.com/photo-of-the-week/photo-of-the-week-okc-apartment-fire-hot-wash",
-      "source": "FireRescue1",
-      "date": "2026-12-04T10:45:13.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Survey: 42% of 911 centers are using, piloting or evaluating AI",
-      "link": "https://www.firerescue1.com/911-and-dispatch/survey-42-of-911-centers-are-using-piloting-or-evaluating-ai",
-      "source": "FireRescue1",
-      "date": "2026-12-04T10:30:36.000Z",
       "category": "news"
     },
     {
@@ -434,20 +441,6 @@
       "source": "Firehouse",
       "date": "2026-12-03T14:16:03.000Z",
       "category": "news"
-    },
-    {
-      "title": "NIOSH Investigation on Jackson Hole, WY, Fire/EMS Incident Leads to Policy Changes",
-      "link": "https://www.firehouse.com/apparatus/type/aerial/news/55422425/federal-investigation-on-jackson-hole-wy-fire-ems-incident-leads-to-policy-changes",
-      "source": "Firehouse",
-      "date": "2026-12-02T13:43:00.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Nominations Sought for 2026 Firehouse Valor, Community Service Awards",
-      "link": "https://www.firehouse.com/valor-awards/news/55422516/nominations-sought-for-2026-firehouse-valor-community-service-awards",
-      "source": "Firehouse",
-      "date": "2026-12-02T13:29:00.000Z",
-      "category": "positive"
     },
     {
       "title": "BRINC Drones Launches New iOS App to Improve First Responder Situational Awareness",
