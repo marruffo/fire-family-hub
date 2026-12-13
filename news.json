@@ -1,6 +1,69 @@
 {
-  "updatedAt": "2026-12-12T06:33:46.969758+00:00",
+  "updatedAt": "2026-12-13T05:13:45.370872+00:00",
   "items": [
+    {
+      "title": "Report: Fire Department, Utility Blamed in Explosion That Killed MO Boy",
+      "link": "https://www.fireengineering.com/fire-safety/report-fire-department-utility-blamed-in-explosion-that-killed-mo-boy/",
+      "source": "Fire Engineering",
+      "date": "2026-12-12T18:36:16.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Red Bluff (CA) Fire Department Honoring Late Captain",
+      "link": "https://www.firefighternation.com/fire-leadership/red-bluff-ca-fire-department-honoring-late-captain/",
+      "source": "Firefighter Nation",
+      "date": "2026-12-12T17:43:52.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Utica (NY) Firefighter Fired Months Before Retirement Over Medical Marijuana use, union says",
+      "link": "https://www.firefighternation.com/fire-leadership/utica-ny-firefighter-fired-months-before-retirement-over-medical-marijuana-use-union-says/",
+      "source": "Firefighter Nation",
+      "date": "2026-12-12T17:15:11.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Pa. bans PFAS firefighting foam, joins other states in protecting firefighters from cancer risks",
+      "link": "https://www.firerescue1.com/cancer/pa-bans-pfas-firefighting-foam-joins-other-states-in-protecting-firefighters-from-cancer-risks",
+      "source": "FireRescue1",
+      "date": "2026-12-12T17:00:00.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Nine People Injured, Including Two Firefighters, in Bronx (NY) Apartment Fire",
+      "link": "https://www.fireengineering.com/firefighting/nine-people-injured-including-two-firefighters-in-bronx-ny-apartment-fire/",
+      "source": "Fire Engineering",
+      "date": "2026-12-12T15:42:41.000Z",
+      "category": "news"
+    },
+    {
+      "title": "One Dead After Morning Fire Destroys Abandoned PA Barn",
+      "link": "https://www.fireengineering.com/firefighting/one-dead-after-morning-fire-destroys-abandoned-pa-barn/",
+      "source": "Fire Engineering",
+      "date": "2026-12-12T15:26:13.000Z",
+      "category": "news"
+    },
+    {
+      "title": "La. fire chief works to build state firefighter cancer registry",
+      "link": "https://www.firerescue1.com/cancer/la-fire-chief-works-to-build-state-firefighter-cancer-registry",
+      "source": "FireRescue1",
+      "date": "2026-12-12T13:00:00.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Blast at Explosives Factory in Serbia Kills at Least 11, Injures More Than 1,770",
+      "link": "https://www.fireengineering.com/fire-safety/blast-at-explosives-factory-in-serbia-causes-fatalities-injures-over-1000/",
+      "source": "Fire Engineering",
+      "date": "2026-12-12T11:46:58.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Perspectives on Leadership: Aaron Heller on Training and Lifelong Learning",
+      "link": "https://www.fireengineering.com/firefighting/fire-leadership/perspectives-on-leadership-aaron-heller-on-training-and-lifelong-learning/",
+      "source": "Fire Engineering",
+      "date": "2026-12-12T04:58:00.000Z",
+      "category": "news"
+    },
     {
       "title": "Historic 170-Year-Old CA Train Depot Heavily Damaged By Fire",
       "link": "https://www.firefighternation.com/news/historic-170-year-old-ca-train-depot-heavily-damaged-by-fire/",
@@ -107,41 +170,6 @@
       "category": "news"
     },
     {
-      "title": "Fire That Destroyed ND Mobile Home Caused by Lithium Ion Batteries",
-      "link": "https://www.fireengineering.com/firefighting/fire-that-destroyed-nd-mobile-home-caused-by-lithium-ion-batteries/",
-      "source": "Fire Engineering",
-      "date": "2026-12-11T09:30:00.000Z",
-      "category": "news"
-    },
-    {
-      "title": "IL Village Appoints New Chief of Public Safety Department",
-      "link": "https://www.fireengineering.com/firefighting/fire-leadership/il-village-appoints-new-chief-of-public-safety-department/",
-      "source": "Fire Engineering",
-      "date": "2026-12-11T06:32:00.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Tower Ladders: Rescue and Removal",
-      "link": "https://www.fireengineering.com/firefighting/tower-ladders-rescue-and-removal/",
-      "source": "Fire Engineering",
-      "date": "2026-12-11T06:00:00.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Firefighter Survival, Mayday Preparedness and Suicide Prevention with Joseph Minehan",
-      "link": "https://www.fireengineering.com/firefighting/firefighter-health/firefighter-survival-mayday-preparedness-and-suicide-prevention-with-joseph-minehan/",
-      "source": "Fire Engineering",
-      "date": "2026-12-11T02:36:00.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Report: Netherlands Hydrogen Pipeline Fire May Have Been Started Deliberately",
-      "link": "https://www.fireengineering.com/fire-safety/report-netherlands-hydrogen-pipeline-fire-may-have-been-started-deliberately/",
-      "source": "Fire Engineering",
-      "date": "2026-12-10T21:14:13.000Z",
-      "category": "news"
-    },
-    {
       "title": "Neb. firefighters union defends battalion chief flagged by state auditor over city vehicle use",
       "link": "https://www.firerescue1.com/labor-and-union-issues/neb-firefighters-union-defends-battalion-chief-flagged-by-state-auditor-over-city-vehicle-use",
       "source": "FireRescue1",
@@ -230,34 +258,6 @@
       "link": "https://www.firerescue1.com/volunteer-fire-service/residents-protest-conn-court-ruling-in-volunteer-fire-department-lawsuit",
       "source": "FireRescue1",
       "date": "2026-12-10T11:08:00.000Z",
-      "category": "news"
-    },
-    {
-      "title": "5 trapped when log truck spills load on car in Wash.",
-      "link": "https://www.firerescue1.com/extrication/5-trapped-when-log-truck-spills-load-on-car-in-wash",
-      "source": "FireRescue1",
-      "date": "2026-12-10T11:07:00.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Denver pilots new approach to critical 911 calls after audit found missed response time goals",
-      "link": "https://www.firerescue1.com/911-and-dispatch/denver-pilots-new-approach-to-critical-911-calls-after-audit-found-missed-response-time-goals",
-      "source": "FireRescue1",
-      "date": "2026-12-10T11:05:00.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Bitter to Brass: Better Conversations",
-      "link": "https://www.firefighternation.com/fire-leadership/career-development/bitter-to-brass-better-conversations/",
-      "source": "Firefighter Nation",
-      "date": "2026-12-10T09:55:00.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Frontline Communications Delivers a Mobile Command Unit to Howard County (MD)",
-      "link": "https://www.firefighternation.com/industry-news/frontline-communications-delivers-a-mobile-command-unit-to-howard-county-md/",
-      "source": "Firefighter Nation",
-      "date": "2026-12-10T07:21:00.000Z",
       "category": "news"
     },
     {
@@ -352,6 +352,34 @@
       "category": "news"
     },
     {
+      "title": "Person jumps from second floor onto firefighter at Mass. house fire",
+      "link": "https://www.firerescue1.com/search-rescue/person-jumps-from-second-floor-onto-firefighter-at-mass-house-fire",
+      "source": "FireRescue1",
+      "date": "2026-12-07T11:50:36.000Z",
+      "category": "news"
+    },
+    {
+      "title": "FDNY launches Li-ion battery warning campaign as fire deaths reach 92 this year",
+      "link": "https://www.firerescue1.com/lithium-ion-battery-fires/fdny-launches-li-ion-battery-warning-campaign-as-fire-deaths-reach-92-this-year",
+      "source": "FireRescue1",
+      "date": "2026-12-07T11:02:58.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Winners announced in 2026 NFFF, Darley Thought Leadership Essay Contest",
+      "link": "https://www.firerescue1.com/winners-announced-in-2026-nfff-darley-thought-leadership-essay-contest",
+      "source": "FireRescue1",
+      "date": "2026-12-07T02:48:58.000Z",
+      "category": "news"
+    },
+    {
+      "title": "L.A. County supervisors move to explore fire control district to fund WUI hardening",
+      "link": "https://www.firerescue1.com/wildfire-and-wildland-urban-interface/l-a-county-supervisors-move-to-explore-fire-control-district-to-fund-wui-hardening",
+      "source": "FireRescue1",
+      "date": "2026-12-06T17:00:00.000Z",
+      "category": "news"
+    },
+    {
       "title": "Man who started Calif. Park Fire sentenced to 34 years to life in prison",
       "link": "https://www.firerescue1.com/Arson-Investigation/man-who-started-calif-park-fire-sentenced-to-34-years-to-life-in-prison",
       "source": "FireRescue1",
@@ -359,38 +387,10 @@
       "category": "news"
     },
     {
-      "title": "FSRI releases film on Lahaina wildfires and Hawaii's response",
-      "link": "https://www.firerescue1.com/wildfire-and-wildland-urban-interface/fsri-releases-film-on-lahaina-wildfires-and-hawaiis-response",
-      "source": "FireRescue1",
-      "date": "2026-12-05T23:33:24.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Pa. fire chief who helped lead Flight 93, mine rescue responses to step down after 45 years",
-      "link": "https://www.firerescue1.com/fire-chief/pa-fire-chief-who-helped-lead-flight-93-mine-rescue-responses-to-step-down-after-45-years",
-      "source": "FireRescue1",
-      "date": "2026-12-05T17:00:00.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Inside a Conn. 911 center: Dispatchers handle AI tools and calls they can't shake",
-      "link": "https://www.firerescue1.com/911-and-dispatch/inside-a-conn-911-center-dispatchers-handle-ai-tools-and-calls-they-cant-shake",
-      "source": "FireRescue1",
-      "date": "2026-12-05T13:00:00.000Z",
-      "category": "news"
-    },
-    {
       "title": "Firefighters Unable to Locate House Fire That Killed Cumberland County, PA, Couple",
       "link": "https://www.firehouse.com/operations-training/news/55423296/firefighters-unable-to-locate-house-fire-that-killed-cumberland-county-pa-couple",
       "source": "Firehouse",
       "date": "2026-12-05T12:58:19.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Union leaders demand Conn. officials staff third station after fatal fire, citing rejected SAFER grant",
-      "link": "https://www.firerescue1.com/labor-and-union-issues/union-leaders-demand-conn-officials-staff-third-station-after-fatal-fire-citing-rejected-safer-grant",
-      "source": "FireRescue1",
-      "date": "2026-12-05T11:07:55.000Z",
       "category": "news"
     },
     {
