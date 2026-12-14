@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-13T05:13:45.370872+00:00",
+  "updatedAt": "2026-12-14T04:24:06.814859+00:00",
   "items": [
+    {
+      "title": "Bath (OH) Fire Chief Receives Ohio Fire Chief Designation",
+      "link": "https://www.firefighternation.com/fire-leadership/bath-oh-fire-chief-receives-ohio-fire-chief-designation/",
+      "source": "Firefighter Nation",
+      "date": "2026-12-13T17:30:29.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Clinton Twp. (MI) Fire Department Forced to Close Companies After Township Rejects OT",
+      "link": "https://www.firefighternation.com/fire-leadership/clinton-twp-mi-fire-department-forced-to-close-companies-after-township-rejects-ot/",
+      "source": "Firefighter Nation",
+      "date": "2026-12-13T17:20:59.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Community rallies behind Conn. firefighter awaiting kidney transplant",
+      "link": "https://www.firerescue1.com/fundraising/community-rallies-behind-conn-firefighter-awaiting-kidney-transplant",
+      "source": "FireRescue1",
+      "date": "2026-12-13T17:00:00.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Firefighters Escape Collapse in MI House Fire",
+      "link": "https://www.fireengineering.com/firefighting/firefighters-escape-collapse-in-mi-house-fire/",
+      "source": "Fire Engineering",
+      "date": "2026-12-13T15:45:17.000Z",
+      "category": "news"
+    },
+    {
+      "title": "One Person, Three Dogs Died in CA Fire Saturday; Two Others Injured",
+      "link": "https://www.fireengineering.com/firefighting/one-person-three-dogs-died-in-ca-fire-saturday-two-others-injured/",
+      "source": "Fire Engineering",
+      "date": "2026-12-13T15:19:31.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Members of Grand Canyon fire review team object to changes made before report's release",
+      "link": "https://www.firerescue1.com/wildfire-and-wildland-urban-interface/members-of-grand-canyon-fire-review-team-object-to-changes-made-before-reports-release",
+      "source": "FireRescue1",
+      "date": "2026-12-13T13:00:00.000Z",
+      "category": "news"
+    },
     {
       "title": "Report: Fire Department, Utility Blamed in Explosion That Killed MO Boy",
       "link": "https://www.fireengineering.com/fire-safety/report-fire-department-utility-blamed-in-explosion-that-killed-mo-boy/",
@@ -16,7 +58,7 @@
       "category": "news"
     },
     {
-      "title": "Utica (NY) Firefighter Fired Months Before Retirement Over Medical Marijuana use, union says",
+      "title": "Utica (NY) Firefighter Fired Months Before Retirement Over Medical Marijuana Use, Union Says",
       "link": "https://www.firefighternation.com/fire-leadership/utica-ny-firefighter-fired-months-before-retirement-over-medical-marijuana-use-union-says/",
       "source": "Firefighter Nation",
       "date": "2026-12-12T17:15:11.000Z",
@@ -149,24 +191,10 @@
       "category": "news"
     },
     {
-      "title": "Methane Detectors Can Alert Residents to Gas Leaks. Why Hasn’t TX Adopted Them?",
-      "link": "https://www.fireengineering.com/fire-safety/methane-detectors-can-alert-residents-to-gas-leaks-why-hasnt-tx-adopted-them/",
-      "source": "Fire Engineering",
-      "date": "2026-12-11T10:27:17.000Z",
-      "category": "news"
-    },
-    {
       "title": "LAFD firefighter charged with kidnapping unhoused woman for sexual assault",
       "link": "https://www.firerescue1.com/legal/lafd-firefighter-charged-with-kidnapping-unhoused-woman-for-sexual-assault",
       "source": "FireRescue1",
       "date": "2026-12-11T10:13:59.000Z",
-      "category": "news"
-    },
-    {
-      "title": "PA County Seeks Proposals for Data Center Emergency Response Assessment",
-      "link": "https://www.fireengineering.com/fire-safety/pa-county-seeks-proposals-for-data-center-emergency-response-assessment/",
-      "source": "Fire Engineering",
-      "date": "2026-12-11T09:46:00.000Z",
       "category": "news"
     },
     {
@@ -219,13 +247,6 @@
       "category": "lodd"
     },
     {
-      "title": "Cleveland Approves Millions to Cover Budget Deficits at Fire and Other Departments",
-      "link": "https://www.firefighternation.com/fire-leadership/cleveland-approves-millions-to-cover-budget-deficits-at-fire-and-other-departments/",
-      "source": "Firefighter Nation",
-      "date": "2026-12-10T13:22:26.000Z",
-      "category": "news"
-    },
-    {
       "title": "Clinton Township, MI, Shuts Down Two Fire Stations Due to Budget",
       "link": "https://www.firehouse.com/careers-education/news/55424307/clinton-township-mi-shuts-down-two-stations-due-to-budget",
       "source": "Firehouse",
@@ -237,27 +258,6 @@
       "link": "https://www.firehouse.com/operations-training/blog/55419193/fire-department-crews-train-even-when-they-dont-know-that-they-are",
       "source": "Firehouse",
       "date": "2026-12-10T13:00:00.000Z",
-      "category": "news"
-    },
-    {
-      "title": "MI Fire Department Forced to Close Companies After Township Rejects OT Request",
-      "link": "https://www.firefighternation.com/fire-leadership/management/mi-fire-department-forced-to-close-companies-after-township-rejects-ot-request/",
-      "source": "Firefighter Nation",
-      "date": "2026-12-10T12:18:19.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Mich. FD takes 2 fire companies out of service after board fails to pass OT funding",
-      "link": "https://www.firerescue1.com/fire-service-staffing/mich-fd-takes-2-fire-companies-out-of-service-after-board-fails-to-pass-ot-funding",
-      "source": "FireRescue1",
-      "date": "2026-12-10T11:15:11.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Residents protest Conn. court ruling in volunteer fire department lawsuit",
-      "link": "https://www.firerescue1.com/volunteer-fire-service/residents-protest-conn-court-ruling-in-volunteer-fire-department-lawsuit",
-      "source": "FireRescue1",
-      "date": "2026-12-10T11:08:00.000Z",
       "category": "news"
     },
     {
@@ -310,6 +310,13 @@
       "category": "news"
     },
     {
+      "title": "Mo. city officials weigh ending shared ambulance service agreement",
+      "link": "https://www.firerescue1.com/mutual-and-automatic-aid/mo-city-officials-weigh-ending-shared-ambulance-service-agreement",
+      "source": "FireRescue1",
+      "date": "2026-12-07T20:50:00.000Z",
+      "category": "news"
+    },
+    {
       "title": "firefighting foam application do's and don'ts",
       "link": "https://www.firehouse.com/operations-training/article/55423529/foam-application-math-the-calculations-firefighters-get-wrong",
       "source": "Firehouse",
@@ -338,6 +345,13 @@
       "category": "news"
     },
     {
+      "title": "Fla. firefighters fired over alleged bug zapper hazing reinstated",
+      "link": "https://www.firerescue1.com/labor-and-union-issues/fla-firefighters-fired-over-alleged-bug-zapper-hazing-reinstated",
+      "source": "FireRescue1",
+      "date": "2026-12-07T15:05:54.000Z",
+      "category": "news"
+    },
+    {
       "title": "Two Dead, Others Hurt in Four-Alarm Fire in Allentown, PA",
       "link": "https://www.firehouse.com/community-risk/investigation-equipment/video/55423338/two-dead-in-four-alarm-fire-in-allentown-pa",
       "source": "Firehouse",
@@ -352,6 +366,13 @@
       "category": "news"
     },
     {
+      "title": "$45K keeps Ohio FD funded after staffing cut to 2 per shift",
+      "link": "https://www.firerescue1.com/legislation-funding/45k-keeps-ohio-fd-funded-after-staffing-cut-to-2-per-shift",
+      "source": "FireRescue1",
+      "date": "2026-12-07T13:50:43.000Z",
+      "category": "news"
+    },
+    {
       "title": "Person jumps from second floor onto firefighter at Mass. house fire",
       "link": "https://www.firerescue1.com/search-rescue/person-jumps-from-second-floor-onto-firefighter-at-mass-house-fire",
       "source": "FireRescue1",
@@ -363,27 +384,6 @@
       "link": "https://www.firerescue1.com/lithium-ion-battery-fires/fdny-launches-li-ion-battery-warning-campaign-as-fire-deaths-reach-92-this-year",
       "source": "FireRescue1",
       "date": "2026-12-07T11:02:58.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Winners announced in 2026 NFFF, Darley Thought Leadership Essay Contest",
-      "link": "https://www.firerescue1.com/winners-announced-in-2026-nfff-darley-thought-leadership-essay-contest",
-      "source": "FireRescue1",
-      "date": "2026-12-07T02:48:58.000Z",
-      "category": "news"
-    },
-    {
-      "title": "L.A. County supervisors move to explore fire control district to fund WUI hardening",
-      "link": "https://www.firerescue1.com/wildfire-and-wildland-urban-interface/l-a-county-supervisors-move-to-explore-fire-control-district-to-fund-wui-hardening",
-      "source": "FireRescue1",
-      "date": "2026-12-06T17:00:00.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Man who started Calif. Park Fire sentenced to 34 years to life in prison",
-      "link": "https://www.firerescue1.com/Arson-Investigation/man-who-started-calif-park-fire-sentenced-to-34-years-to-life-in-prison",
-      "source": "FireRescue1",
-      "date": "2026-12-06T13:00:00.000Z",
       "category": "news"
     },
     {
