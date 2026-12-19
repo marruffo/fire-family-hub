@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-18T18:07:50.934184+00:00",
+  "updatedAt": "2026-12-19T17:38:01.696352+00:00",
   "items": [
+    {
+      "title": "OH Firefighters Rescue Man Buried Up to His Chin in Grain Silo",
+      "link": "https://www.firefighternation.com/firerescue/oh-firefighters-rescue-man-buried-up-to-his-chin-in-grain-silo/",
+      "source": "Firefighter Nation",
+      "date": "2026-12-19T16:01:23.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Firefighter Fitness, Firehouse Culture, and Leadership Accountability",
+      "link": "https://www.firefighternation.com/health-wellness/firefighter-fitness/firefighter-fitness-firehouse-culture-and-leadership-accountability/",
+      "source": "Firefighter Nation",
+      "date": "2026-12-19T14:02:28.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Wildland Urban Interface Firefighting: Tactics and Structure Protection with Todd McNeil",
+      "link": "https://www.fireengineering.com/firefighting/wildland-firefighting/wildland-urban-interface-firefighting-tactics-and-structure-protection-with-todd-mcneil/",
+      "source": "Fire Engineering",
+      "date": "2026-12-19T13:55:56.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Wear Your Safety Gear",
+      "link": "https://www.fireengineering.com/firefighting/wear-your-safety-gear/",
+      "source": "Fire Engineering",
+      "date": "2026-12-19T11:00:00.000Z",
+      "category": "news"
+    },
     {
       "title": "180 Evaluated for CO Exposure at Ann Arbor, MI, School",
       "link": "https://www.firehouse.com/ems/news/55426218/180-evaluated-for-co-exposure-at-ann-arbor-mi-school",
@@ -135,7 +163,7 @@
       "category": "news"
     },
     {
-      "title": "Are You Afraid of The Dark?",
+      "title": "Are You Afraid of the Dark?",
       "link": "https://www.fireengineering.com/firefighter-training/are-you-afraid-of-the-dark/",
       "source": "Fire Engineering",
       "date": "2026-12-18T10:28:00.000Z",
@@ -156,24 +184,10 @@
       "category": "news"
     },
     {
-      "title": "Interim Chief Tapped to Lead IL Fire Department",
-      "link": "https://www.fireengineering.com/firefighting/fire-leadership/interim-chief-tapped-to-lead-il-fire-department/",
+      "title": "Performance Advantage Company Announces Move to New, Expanded Facility",
+      "link": "https://www.fireengineering.com/industry-news/performance-advantage-company-announces-move-to-new-expanded-facility/",
       "source": "Fire Engineering",
-      "date": "2026-12-18T05:49:00.000Z",
-      "category": "news"
-    },
-    {
-      "title": "City Manager Appoints New Austin (TX) Fire Chief",
-      "link": "https://www.fireengineering.com/firefighting/fire-leadership/city-manager-appoints-new-austin-tx-fire-chief/",
-      "source": "Fire Engineering",
-      "date": "2026-12-18T05:16:00.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Laguna Beach (CA) Fire Chief Set to Retire",
-      "link": "https://www.fireengineering.com/firefighting/fire-leadership/laguna-beach-ca-fire-chief-set-to-retire/",
-      "source": "Fire Engineering",
-      "date": "2026-12-18T05:02:00.000Z",
+      "date": "2026-12-18T06:01:00.000Z",
       "category": "news"
     },
     {
@@ -209,20 +223,6 @@
       "link": "https://www.firehouse.com/community-risk/investigation-equipment/video/55425818/grease-fire-spreads-engulfs-mansion-in-goodyear-az",
       "source": "Firehouse",
       "date": "2026-12-17T16:32:45.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Norwich (CT) Volunteer Departments Choose Not to Appeal Court Ruling on Unified Command",
-      "link": "https://www.firefighternation.com/fire-leadership/norwich-ct-volunteer-departments-choose-not-to-appeal-court-ruling-on-unified-command/",
-      "source": "Firefighter Nation",
-      "date": "2026-12-17T16:20:01.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Divided Council Turns Down 15% Raises for Huntington Beach (CA) Fire Department Personnel",
-      "link": "https://www.firefighternation.com/news/divided-council-turns-down-15-raises-for-huntington-beach-ca-fire-department-personnel/",
-      "source": "Firefighter Nation",
-      "date": "2026-12-17T16:16:35.000Z",
       "category": "news"
     },
     {
@@ -394,6 +394,20 @@
       "category": "lodd"
     },
     {
+      "title": "'A tremendous loss': Conn. FD mourns sudden line-of-duty death of firefighter",
+      "link": "https://www.firerescue1.com/line-of-duty-death-lodd/a-tremendous-loss-conn-fd-mourns-sudden-line-of-duty-death-of-firefighter",
+      "source": "FireRescue1",
+      "date": "2026-12-14T13:56:15.000Z",
+      "category": "lodd"
+    },
+    {
+      "title": "Nev. governor declares emergency after 14-vehicle crash, fire collapses part of I-80 tunnel",
+      "link": "https://www.firerescue1.com/vehicle-fire-and-crash-incidents/nev-governor-declares-emergency-after-14-vehicle-crash-fire-collapses-part-of-i-80-tunnel",
+      "source": "FireRescue1",
+      "date": "2026-12-14T11:02:04.000Z",
+      "category": "news"
+    },
+    {
       "title": "Community rallies behind Conn. firefighter awaiting kidney transplant",
       "link": "https://www.firerescue1.com/fundraising/community-rallies-behind-conn-firefighter-awaiting-kidney-transplant",
       "source": "FireRescue1",
@@ -405,20 +419,6 @@
       "link": "https://www.firerescue1.com/wildfire-and-wildland-urban-interface/members-of-grand-canyon-fire-review-team-object-to-changes-made-before-reports-release",
       "source": "FireRescue1",
       "date": "2026-12-13T13:00:00.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Pa. bans PFAS firefighting foam, joins other states in protecting firefighters from cancer risks",
-      "link": "https://www.firerescue1.com/cancer/pa-bans-pfas-firefighting-foam-joins-other-states-in-protecting-firefighters-from-cancer-risks",
-      "source": "FireRescue1",
-      "date": "2026-12-12T17:00:00.000Z",
-      "category": "news"
-    },
-    {
-      "title": "La. fire chief works to build state firefighter cancer registry",
-      "link": "https://www.firerescue1.com/cancer/la-fire-chief-works-to-build-state-firefighter-cancer-registry",
-      "source": "FireRescue1",
-      "date": "2026-12-12T13:00:00.000Z",
       "category": "news"
     },
     {
