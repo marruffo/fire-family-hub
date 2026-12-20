@@ -1,11 +1,53 @@
 {
-  "updatedAt": "2026-12-19T17:38:01.696352+00:00",
+  "updatedAt": "2026-12-20T17:45:37.248262+00:00",
   "items": [
+    {
+      "title": "Vacaville (CA) Native Promoted to Deputy Fire Chief",
+      "link": "https://www.firefighternation.com/fire-leadership/vacaville-ca-native-promoted-to-deputy-fire-chief/",
+      "source": "Firefighter Nation",
+      "date": "2026-12-20T17:06:22.000Z",
+      "category": "positive"
+    },
+    {
+      "title": "McClure Borough (PA) Suspends McClure Fire Department",
+      "link": "https://www.firefighternation.com/fire-leadership/mcclure-borough-pa-suspends-mcclure-fire-department/",
+      "source": "Firefighter Nation",
+      "date": "2026-12-20T16:41:37.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Firefighter Playing Santa in Sleigh Ride Suffers Cardiac Arrest in England",
+      "link": "https://www.firehouse.com/safety-health/news/55426398/firefighter-playing-santa-in-sleigh-ride-suffers-cardiac-arrest-in-england",
+      "source": "Firehouse",
+      "date": "2026-12-19T23:06:44.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Tualatin Valley (OR) Fire and Rescue Names Next Fire Chief",
+      "link": "https://www.firefighternation.com/fire-leadership/tualatin-valley-or-fire-and-rescue-names-next-fire-chief/",
+      "source": "Firefighter Nation",
+      "date": "2026-12-19T17:25:39.000Z",
+      "category": "news"
+    },
     {
       "title": "OH Firefighters Rescue Man Buried Up to His Chin in Grain Silo",
       "link": "https://www.firefighternation.com/firerescue/oh-firefighters-rescue-man-buried-up-to-his-chin-in-grain-silo/",
       "source": "Firefighter Nation",
       "date": "2026-12-19T16:01:23.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Two Firefighters Suffer Minor Injuries Battling IA Fire",
+      "link": "https://www.fireengineering.com/firefighting/two-firefighters-suffer-minor-injuries-battling-ia-fire/",
+      "source": "Fire Engineering",
+      "date": "2026-12-19T15:42:06.000Z",
+      "category": "news"
+    },
+    {
+      "title": "One Dead After Fire at OH Apartment Building",
+      "link": "https://www.fireengineering.com/firefighting/one-dead-after-fire-at-oh-apartment-building/",
+      "source": "Fire Engineering",
+      "date": "2026-12-19T15:24:45.000Z",
       "category": "news"
     },
     {
@@ -170,13 +212,6 @@
       "category": "news"
     },
     {
-      "title": "Exploding Aerosol Cans Reported During Fire at LA Auto Rental Business",
-      "link": "https://www.fireengineering.com/firefighting/exploding-aerosol-cans-reported-during-fire-at-la-auto-rental-business/",
-      "source": "Fire Engineering",
-      "date": "2026-12-18T09:11:00.000Z",
-      "category": "news"
-    },
-    {
       "title": "PA City Passes Balanced Budget, Plans to Implement Fire Fee",
       "link": "https://www.firefighternation.com/fire-leadership/management/pa-city-passes-balanced-budget-plans-to-implement-fire-fee/",
       "source": "Firefighter Nation",
@@ -184,38 +219,10 @@
       "category": "news"
     },
     {
-      "title": "Performance Advantage Company Announces Move to New, Expanded Facility",
-      "link": "https://www.fireengineering.com/industry-news/performance-advantage-company-announces-move-to-new-expanded-facility/",
-      "source": "Fire Engineering",
-      "date": "2026-12-18T06:01:00.000Z",
-      "category": "news"
-    },
-    {
       "title": "NIOSH: EMS providers 4 times more likely to be hurt on the job",
       "link": "https://www.firerescue1.com/health-wellness/niosh-ems-providers-4-times-more-likely-to-be-hurt-on-the-job",
       "source": "FireRescue1",
       "date": "2026-12-17T22:25:54.000Z",
-      "category": "news"
-    },
-    {
-      "title": "How L.A. City Hall Could Raid the Fire Department’s New Tax Money",
-      "link": "https://www.firefighternation.com/fire-leadership/management/how-l-a-city-hall-could-raid-the-fire-departments-new-tax-money/",
-      "source": "Firefighter Nation",
-      "date": "2026-12-17T16:42:30.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Memorial Honors NM Fallen Firefighters",
-      "link": "https://www.firefighternation.com/news/memorial-honors-nm-fallen-firefighters/",
-      "source": "Firefighter Nation",
-      "date": "2026-12-17T16:39:51.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Pinellas (FL) Pauses Looking at Fire Fees Amid Tax Change Fallout",
-      "link": "https://www.firefighternation.com/fire-leadership/pinellas-fl-pauses-looking-at-fire-fees-amid-tax-change-fallout/",
-      "source": "Firefighter Nation",
-      "date": "2026-12-17T16:33:14.000Z",
       "category": "news"
     },
     {
@@ -387,6 +394,13 @@
       "category": "news"
     },
     {
+      "title": "Pa. township breaks ground on $19M emergency services center after 30-year wait",
+      "link": "https://www.firerescue1.com/station-design/pa-township-breaks-ground-on-19m-emergency-services-center-after-30-year-wait",
+      "source": "FireRescue1",
+      "date": "2026-12-14T15:46:35.000Z",
+      "category": "news"
+    },
+    {
       "title": "East Lyme, CT, Firefighter Dies Following Medical Emergency On Duty",
       "link": "https://www.firehouse.com/lodds/news/55424840/east-lyme-ct-firefighter-dies-following-medical-emergency-on-duty",
       "source": "Firehouse LODD",
@@ -401,24 +415,17 @@
       "category": "lodd"
     },
     {
+      "title": "1 dead, several hurt in N.J. house fire",
+      "link": "https://www.firerescue1.com/structure-fire/1-dead-several-hurt-in-n-j-house-fire",
+      "source": "FireRescue1",
+      "date": "2026-12-14T13:35:18.000Z",
+      "category": "news"
+    },
+    {
       "title": "Nev. governor declares emergency after 14-vehicle crash, fire collapses part of I-80 tunnel",
       "link": "https://www.firerescue1.com/vehicle-fire-and-crash-incidents/nev-governor-declares-emergency-after-14-vehicle-crash-fire-collapses-part-of-i-80-tunnel",
       "source": "FireRescue1",
       "date": "2026-12-14T11:02:04.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Community rallies behind Conn. firefighter awaiting kidney transplant",
-      "link": "https://www.firerescue1.com/fundraising/community-rallies-behind-conn-firefighter-awaiting-kidney-transplant",
-      "source": "FireRescue1",
-      "date": "2026-12-13T17:00:00.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Members of Grand Canyon fire review team object to changes made before report's release",
-      "link": "https://www.firerescue1.com/wildfire-and-wildland-urban-interface/members-of-grand-canyon-fire-review-team-object-to-changes-made-before-reports-release",
-      "source": "FireRescue1",
-      "date": "2026-12-13T13:00:00.000Z",
       "category": "news"
     },
     {
@@ -441,13 +448,6 @@
       "source": "Firehouse",
       "date": "2026-12-10T15:18:54.000Z",
       "category": "positive"
-    },
-    {
-      "title": "Norwich, CT, Residents Protest Court Ruling Against Volunteer Fire Departments",
-      "link": "https://www.firehouse.com/careers-education/video/55424338/norwich-ct-residents-protest-court-ruling-against-volunteer-fire-departments",
-      "source": "Firehouse",
-      "date": "2026-12-10T14:53:22.000Z",
-      "category": "news"
     },
     {
       "title": "Westbury, NY, Firefighter Stricken While Responding, Dies",
