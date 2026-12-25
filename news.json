@@ -1,6 +1,55 @@
 {
-  "updatedAt": "2026-12-24T19:31:00.514209+00:00",
+  "updatedAt": "2026-12-25T19:19:29.822995+00:00",
   "items": [
+    {
+      "title": "A Lightning Strike Kills Six and Injures 11 at a Soccer Tournament in South Africa",
+      "link": "https://www.fireengineering.com/firefighting/a-lightning-strike-kills-six-and-injures-11-at-a-soccer-tournament-in-south-africa/",
+      "source": "Fire Engineering",
+      "date": "2026-12-25T16:57:50.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Rapid City (SD) Fire Department TackleS Chemical Spill at South Dakota Mines",
+      "link": "https://www.firefighternation.com/fire-leadership/rapid-city-sd-fire-department-tackles-chemical-spill-at-south-dakota-mines/",
+      "source": "Firefighter Nation",
+      "date": "2026-12-25T16:17:41.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Manchester (CT) Fire Battalion Chief Fired After Hate Crime Charge, Town Manager Said",
+      "link": "https://www.firefighternation.com/fire-leadership/manchester-ct-fire-battalion-chief-fired-after-hate-crime-charge-town-manager-said/",
+      "source": "Firefighter Nation",
+      "date": "2026-12-25T16:09:23.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Two Children Died, One Hospitalized After TX House Fire",
+      "link": "https://www.fireengineering.com/firefighting/two-children-died-one-hospitalized-after-tx-house-fire/",
+      "source": "Fire Engineering",
+      "date": "2026-12-25T15:19:21.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Connected Wherever the Mission Goes",
+      "link": "https://www.firerescue1.com/fire-products/communications/connected-wherever-the-mission-goes",
+      "source": "FireRescue1",
+      "date": "2026-12-24T23:33:50.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Emergency Technical Decon Partners With Ten-8 Fire & Safety, Welcoming New ISP Provider in Florida and Georgia Region",
+      "link": "https://www.firerescue1.com/fire-products/Personal-protective-equipment-ppe/emergency-technical-decon-partners-with-ten-8-fire-safety-welcoming-new-isp-provider-in-florida-and-georgia-region",
+      "source": "FireRescue1",
+      "date": "2026-12-24T23:04:48.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Emergency Technical Decon Becomes First Fully Verified to the NFPA 1851-2020 Standard ISP Utilizing CO2 Technologies in Its Mission to Reduce Firefighter Occupational Cancer",
+      "link": "https://www.firerescue1.com/fire-products/Personal-protective-equipment-ppe/emergency-technical-decon-becomes-first-fully-verified-to-the-nfpa-1851-2020-standard-isp-utilizing-co2-technologies-in-its-mission-to-reduce-firefighter-occupational-cancer",
+      "source": "FireRescue1",
+      "date": "2026-12-24T23:02:46.000Z",
+      "category": "news"
+    },
     {
       "title": "Christmas Tree Honors 343 FDNY Firefighters Killed in 9/11 Attacks",
       "link": "https://www.firefighternation.com/lifestyle/firefighter-life/christmas-tree-honors-343-fdny-firefighters-killed-in-9-11-attacks/",
@@ -93,24 +142,10 @@
       "category": "news"
     },
     {
-      "title": "Fatal IN Apartment Fire Under Investigation",
-      "link": "https://www.fireengineering.com/firefighting/fatal-in-apartment-fire-under-investigation/",
-      "source": "Fire Engineering",
-      "date": "2026-12-24T09:32:00.000Z",
-      "category": "news"
-    },
-    {
       "title": "Dr. Lori Moore-Merrell and Sean DeCrane on Global Fire Service Collaboration",
       "link": "https://www.firefighternation.com/firefighting/dr-lori-moore-merrell-and-sean-decrane-on-global-fire-service-collaboration/",
       "source": "Firefighter Nation",
       "date": "2026-12-24T05:49:00.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Five Missing After China Chemical Plant Explosion",
-      "link": "https://www.fireengineering.com/technical-rescue/industrial/five-missing-after-china-chemical-plant-explosion/",
-      "source": "Fire Engineering",
-      "date": "2026-12-24T05:36:00.000Z",
       "category": "news"
     },
     {
@@ -139,13 +174,6 @@
       "link": "https://www.firehouse.com/careers-education/news/55426996/firehouse-daily-news-roundup-dec-23-2026",
       "source": "Firehouse",
       "date": "2026-12-23T16:40:12.000Z",
-      "category": "news"
-    },
-    {
-      "title": "WA Firefighters Pull a Grinch, Douse Community Bonfire in Front of Hundreds",
-      "link": "https://www.firefighternation.com/news/wa-firefighters-pull-a-grinch-douse-community-bonfire-in-front-of-hundreds/",
-      "source": "Firefighter Nation",
-      "date": "2026-12-23T15:58:00.000Z",
       "category": "news"
     },
     {
@@ -209,13 +237,6 @@
       "link": "https://www.firehouse.com/safety-health/news/55426952/nfpa-modifies-sprinkler-standards-following-deadly-fall-river-ma-blaze",
       "source": "Firehouse",
       "date": "2026-12-23T12:53:17.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Firefighter Brotherhood, Leadership, and Resilience: Anthony Gillan’s Story",
-      "link": "https://www.firefighternation.com/health-wellness/firefighter-mental-health/firefighter-brotherhood-leadership-and-resilience-anthony-gillan-story/",
-      "source": "Firefighter Nation",
-      "date": "2026-12-23T02:28:00.000Z",
       "category": "news"
     },
     {
@@ -310,6 +331,20 @@
       "category": "news"
     },
     {
+      "title": "Md. county plans to move medic units from firehouses as chief disputes decision",
+      "link": "https://www.firerescue1.com/fire-ems/md-county-plans-to-move-medic-units-from-firehouses-as-chief-disputes-decision",
+      "source": "FireRescue1",
+      "date": "2026-12-21T14:18:13.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Mich. deputies critically wounded in shooting during welfare check",
+      "link": "https://www.firerescue1.com/violence-against-first-responders/mich-deputies-critically-wounded-in-shooting-during-welfare-check",
+      "source": "FireRescue1",
+      "date": "2026-12-21T13:11:17.000Z",
+      "category": "news"
+    },
+    {
       "title": "Firefighter Playing Santa in Sleigh Ride Suffers Cardiac Arrest in England",
       "link": "https://www.firehouse.com/safety-health/news/55426398/firefighter-playing-santa-in-sleigh-ride-suffers-cardiac-arrest-in-england",
       "source": "Firehouse",
@@ -342,34 +377,6 @@
       "link": "https://www.firehouse.com/safety-health/video/55426117/niosh-miscommunication-a-factor-in-londonderry-nh-firefighters-flashover-injury",
       "source": "Firehouse",
       "date": "2026-12-18T15:30:21.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Pa. hospital to stop replacing ambulance supplies, worrying rural EMS agencies",
-      "link": "https://www.firerescue1.com/fire-based-ems/pa-hospital-to-stop-replacing-ambulance-supplies-worrying-rural-ems-agencies",
-      "source": "FireRescue1",
-      "date": "2026-12-18T13:41:41.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Conn. city to shift paramedic response from fire department to AMR",
-      "link": "https://www.firerescue1.com/fire-based-ems/conn-city-to-shift-paramedic-response-from-fire-department-to-amr",
-      "source": "FireRescue1",
-      "date": "2026-12-18T13:37:30.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Mass. firefighter returns to work after life-threatening fall at academy",
-      "link": "https://www.firerescue1.com/health-wellness/mass-firefighter-returns-to-work-after-life-threatening-fall-at-academy",
-      "source": "FireRescue1",
-      "date": "2026-12-18T10:50:35.000Z",
-      "category": "news"
-    },
-    {
-      "title": "NIOSH: EMS providers 4 times more likely to be hurt on the job",
-      "link": "https://www.firerescue1.com/health-wellness/niosh-ems-providers-4-times-more-likely-to-be-hurt-on-the-job",
-      "source": "FireRescue1",
-      "date": "2026-12-17T22:25:54.000Z",
       "category": "news"
     },
     {
@@ -483,27 +490,6 @@
       "source": "Firehouse LODD",
       "date": "2026-11-08T09:27:59.000Z",
       "category": "lodd"
-    },
-    {
-      "title": "Operative IQ and Signifi partner to bring intelligent resource management to EMS agencies",
-      "link": "https://www.firerescue1.com/fire-products/Fire-Software/operative-iq-and-signifi-partner-to-bring-intelligent-resource-management-to-ems-agencies",
-      "source": "FireRescue1",
-      "date": "2026-11-06T15:47:52.000Z",
-      "category": "news"
-    },
-    {
-      "title": "AFG grant assistance: Prepare before the application opens",
-      "link": "https://www.firerescue1.com/fire-products/vehicle-equipment/exhaust-removal-systems/afg-grant-assistance-prepare-before-the-application-opens",
-      "source": "FireRescue1",
-      "date": "2026-11-06T15:34:25.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Dallas unifies police and fire operations with Mark43",
-      "link": "https://www.firerescue1.com/fire-products/software/cad/dallas-unifies-police-and-fire-operations-with-mark43",
-      "source": "FireRescue1",
-      "date": "2026-11-06T14:23:09.000Z",
-      "category": "news"
     },
     {
       "title": "Update: Raft River, ID, Firefighter Killed in Rig Crash Identified",
