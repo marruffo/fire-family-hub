@@ -1,6 +1,41 @@
 {
-  "updatedAt": "2026-12-26T18:04:57.810558+00:00",
+  "updatedAt": "2026-12-27T18:28:50.847835+00:00",
   "items": [
+    {
+      "title": "Mifflinburg (PA) Fire Chief Stepping Down After Nearly 40 Years of Service",
+      "link": "https://www.firefighternation.com/fire-leadership/mifflinburg-pa-fire-chief-stepping-down-after-nearly-40-years-of-service/",
+      "source": "Firefighter Nation",
+      "date": "2026-12-27T16:45:56.000Z",
+      "category": "news"
+    },
+    {
+      "title": "The Heartwarming Reason This Syracuse (NY) Firefighter Spent Three Years Reviving a Broken-Down Building",
+      "link": "https://www.firefighternation.com/lifestyle/the-heartwarming-reason-this-syracuse-ny-firefighter-spent-three-years-reviving-a-broken-down-building/",
+      "source": "Firefighter Nation",
+      "date": "2026-12-27T16:37:19.000Z",
+      "category": "news"
+    },
+    {
+      "title": "MN New Mom Escapes Christmas Fire with Newborn, but Her Partner Is Critically Injured",
+      "link": "https://www.fireengineering.com/firefighting/mn-new-mom-escapes-christmas-fire-with-newborn-but-her-partner-is-critically-injured/",
+      "source": "Fire Engineering",
+      "date": "2026-12-27T15:43:52.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Four Hospitalized After Residents Rescued from Burning CA Home",
+      "link": "https://www.fireengineering.com/firefighting/four-hospitalized-after-residents-rescued-from-burning-ca-home/",
+      "source": "Fire Engineering",
+      "date": "2026-12-27T15:25:11.000Z",
+      "category": "positive"
+    },
+    {
+      "title": "Fire at Retirement Home in Brazil Kills 14, Officials Say",
+      "link": "https://www.fireengineering.com/fire-safety/fire-at-retirement-home-in-brazil-kills-14-officials-say/",
+      "source": "Fire Engineering",
+      "date": "2026-12-27T12:24:26.000Z",
+      "category": "news"
+    },
     {
       "title": "Carroll (MD) Fire Chief Questions Funding for State-Mandated Cancer Screenings",
       "link": "https://www.firefighternation.com/news/carroll-md-fire-chief-questions-funding-for-state-mandated-cancer-screenings/",
@@ -13,6 +48,20 @@
       "link": "https://www.firefighternation.com/fire-leadership/fire-chief-who-spent-26-years-serving-small-jackson-county-mi-township-hangs-up-gear/",
       "source": "Firefighter Nation",
       "date": "2026-12-26T16:25:01.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Firefighter Saves Family Trapped in Burning MI Home",
+      "link": "https://www.fireengineering.com/firefighting/firefighter-saves-family-trapped-in-burning-mi-home/",
+      "source": "Fire Engineering",
+      "date": "2026-12-26T15:34:50.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Christmas Day Apartment Fire Displaces About 40 People in CA",
+      "link": "https://www.fireengineering.com/firefighting/christmas-day-apartment-fire-displaces-about-40-people-in-ca/",
+      "source": "Fire Engineering",
+      "date": "2026-12-26T15:24:07.000Z",
       "category": "news"
     },
     {
@@ -125,55 +174,6 @@
       "link": "https://www.fireengineering.com/technical-rescue/structural-collapse/three-killed-thee-injured-in-tx-warehouse-collapse/",
       "source": "Fire Engineering",
       "date": "2026-12-24T11:16:09.000Z",
-      "category": "news"
-    },
-    {
-      "title": "16 Firefighters Hospitalized After CA Chemical Fire",
-      "link": "https://www.fireengineering.com/technical-rescue/firefighter-hazmat/16-firefighters-hospitalized-after-ca-chemical-fire/",
-      "source": "Fire Engineering",
-      "date": "2026-12-24T11:07:22.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Two Critical with Injuries Suffered in Early Morning PA Fire",
-      "link": "https://www.fireengineering.com/firefighting/two-critical-with-injuries-suffered-in-early-morning-pa-fire/",
-      "source": "Fire Engineering",
-      "date": "2026-12-24T10:36:46.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Carbon Monoxide Leak Displaces MI Apartment Residents",
-      "link": "https://www.fireengineering.com/firefighting/residents-evacuated-from-mi-apartments-after-carbon-monoxide-leak/",
-      "source": "Fire Engineering",
-      "date": "2026-12-24T10:30:01.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Before Electric Lights, Christmas Tree Candles Brought Fire Safety Challenges",
-      "link": "https://www.fireengineering.com/fire-safety/before-electric-lights-christmas-tree-candles-fire-safety-challenges/",
-      "source": "Fire Engineering",
-      "date": "2026-12-24T10:28:00.000Z",
-      "category": "news"
-    },
-    {
-      "title": "AL Firefighters, Police Save Three People Trapped by Flooding",
-      "link": "https://www.fireengineering.com/technical-rescue/water-rescue/al-firefighters-police-save-three-people-trapped-by-flooding/",
-      "source": "Fire Engineering",
-      "date": "2026-12-24T10:27:31.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Fort Worth (TX) First Responders Called Out City’s Workers’ Comp",
-      "link": "https://www.firefighternation.com/health-wellness/physical-health/fort-worth-tx-first-responders-called-out-citys-workers-comp/",
-      "source": "Firefighter Nation",
-      "date": "2026-12-24T10:22:00.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Dr. Lori Moore-Merrell and Sean DeCrane on Global Fire Service Collaboration",
-      "link": "https://www.firefighternation.com/firefighting/dr-lori-moore-merrell-and-sean-decrane-on-global-fire-service-collaboration/",
-      "source": "Firefighter Nation",
-      "date": "2026-12-24T05:49:00.000Z",
       "category": "news"
     },
     {
