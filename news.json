@@ -1,6 +1,97 @@
 {
-  "updatedAt": "2026-12-27T18:28:50.847835+00:00",
+  "updatedAt": "2026-12-28T23:22:24.518544+00:00",
   "items": [
+    {
+      "title": "Wis. firefighter, ambulance struck at Christmas Day crash scene",
+      "link": "https://www.firerescue1.com/apparatus-crash/wis-firefighter-ambulance-struck-at-christmas-day-crash-scene",
+      "source": "FireRescue1",
+      "date": "2026-12-28T17:56:47.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Ohio fire chief placed on leave amid charity toy drive theft allegation",
+      "link": "https://www.firerescue1.com/legal/ohio-fire-chief-placed-on-leave-amid-charity-toy-drive-theft-allegation",
+      "source": "FireRescue1",
+      "date": "2026-12-28T17:11:05.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Firehouse.com Reviews 2026 Events Including 25th Anniversary of 9/11",
+      "link": "https://www.firehouse.com/operations-training/news/55427131/firehousecom-reviews-2026-events-including-25th-anniversary-of-9-11",
+      "source": "Firehouse",
+      "date": "2026-12-28T17:08:43.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Ferrysburg (MI) Fire Chief to Retire After More Than 40 Years on the Job",
+      "link": "https://www.firefighternation.com/fire-leadership/ferrysburg-mi-fire-chief-to-retire-after-more-than-40-years-on-the-job/",
+      "source": "Firefighter Nation",
+      "date": "2026-12-28T17:07:01.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Firehouse News Log - Dec. 28, 2026",
+      "link": "https://www.firehouse.com/rescue/technical-rescue/confined-space/news/55427205/firehouse-news-log-dec-28-2026",
+      "source": "Firehouse",
+      "date": "2026-12-28T16:59:17.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Highland Heights (OH) Fire Chief on Leave Amid Charity Toy Drive Theft Allegation",
+      "link": "https://www.firefighternation.com/fire-leadership/highland-heights-oh-fire-chief-on-leave-amid-charity-toy-drive-theft-allegation/",
+      "source": "Firefighter Nation",
+      "date": "2026-12-28T16:53:55.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Kan. firefighter's family escapes Christmas morning fire",
+      "link": "https://www.firerescue1.com/search-rescue/kan-firefighters-family-escapes-christmas-morning-fire",
+      "source": "FireRescue1",
+      "date": "2026-12-28T16:53:50.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Honolulu firefighters rescue ill teen from hiking trail",
+      "link": "https://www.firerescue1.com/search-rescue/honolulu-firefighters-rescue-ill-teen-from-hiking-trail",
+      "source": "FireRescue1",
+      "date": "2026-12-28T16:24:33.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Pennsylvania's Junior Firefighters Allowed More Time to Volunteer",
+      "link": "https://www.firehouse.com/operations-training/video/55427191/pennsylvanias-junior-firefighters-allowed-more-time-to-volunteer",
+      "source": "Firehouse",
+      "date": "2026-12-28T15:53:11.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Durham, NC, Church Destroyed; Crews Hampered by Hydrant Issues",
+      "link": "https://www.firehouse.com/community-risk/investigation-equipment/video/55427185/durham-nc-church-destroyed-crews-hampered-by-hydrant-issues",
+      "source": "Firehouse",
+      "date": "2026-12-28T15:34:26.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Historic TX Home Destroyed by Fire, Officials Say",
+      "link": "https://www.fireengineering.com/firefighting/historic-tx-home-destroyed-by-fire-officials-say/",
+      "source": "Fire Engineering",
+      "date": "2026-12-28T15:33:58.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Fire Damages WA Restaurant, Apartment; One Hospitalized",
+      "link": "https://www.fireengineering.com/firefighting/fire-damages-wa-restaurant-apartment-one-hospitalized/",
+      "source": "Fire Engineering",
+      "date": "2026-12-28T15:23:59.000Z",
+      "category": "news"
+    },
+    {
+      "title": "The Hard-Environment Mindset",
+      "link": "https://www.fireengineering.com/firefighting/fire-leadership/full-contact-leadership-the-hard-environment-mindset/",
+      "source": "Fire Engineering",
+      "date": "2026-12-28T10:58:00.000Z",
+      "category": "news"
+    },
     {
       "title": "Mifflinburg (PA) Fire Chief Stepping Down After Nearly 40 Years of Service",
       "link": "https://www.firefighternation.com/fire-leadership/mifflinburg-pa-fire-chief-stepping-down-after-nearly-40-years-of-service/",
@@ -34,6 +125,13 @@
       "link": "https://www.fireengineering.com/fire-safety/fire-at-retirement-home-in-brazil-kills-14-officials-say/",
       "source": "Fire Engineering",
       "date": "2026-12-27T12:24:26.000Z",
+      "category": "news"
+    },
+    {
+      "title": "Hooks & Hoses: Colby Dodd on Forcible Entry",
+      "link": "https://www.fireengineering.com/firefighting/hooks-hoses-colby-dodd-on-forcible-entry/",
+      "source": "Fire Engineering",
+      "date": "2026-12-27T06:12:00.000Z",
       "category": "news"
     },
     {
@@ -100,20 +198,6 @@
       "category": "news"
     },
     {
-      "title": "Two Children Died, One Hospitalized After TX House Fire",
-      "link": "https://www.fireengineering.com/firefighting/two-children-died-one-hospitalized-after-tx-house-fire/",
-      "source": "Fire Engineering",
-      "date": "2026-12-25T15:19:21.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Commanding Alone: Incident Command, Fireground Decision Making, and Building Trust",
-      "link": "https://www.fireengineering.com/firefighting/commanding-alone-incident-command-fireground-decision-making-and-building-trust/",
-      "source": "Fire Engineering",
-      "date": "2026-12-25T13:41:00.000Z",
-      "category": "news"
-    },
-    {
       "title": "Connected Wherever the Mission Goes",
       "link": "https://www.firerescue1.com/fire-products/communications/connected-wherever-the-mission-goes",
       "source": "FireRescue1",
@@ -142,38 +226,10 @@
       "category": "news"
     },
     {
-      "title": "Norwich (CT) Shares Plan for Volunteer and Career Firefighters Cooperating",
-      "link": "https://www.firefighternation.com/fire-leadership/norwich-ct-shares-plan-for-volunteer-and-career-firefighters-cooperating/",
-      "source": "Firefighter Nation",
-      "date": "2026-12-24T15:35:43.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Judge: Eldridge (IA) Volunteers Own Firefighting Equipment for Now",
-      "link": "https://www.firefighternation.com/fire-leadership/management/judge-eldridge-ia-volunteers-own-firefighting-equipment-for-now/",
-      "source": "Firefighter Nation",
-      "date": "2026-12-24T14:48:29.000Z",
-      "category": "news"
-    },
-    {
       "title": "After Two Pilots Die in California, Officials Question Risks of Remote Wildland Firefighting",
       "link": "https://www.firehouse.com/operations-training/wildland/news/55427114/after-two-pilots-die-in-california-officials-question-risks-of-remote-wildland-firefighting",
       "source": "Firehouse",
       "date": "2026-12-24T14:10:00.000Z",
-      "category": "news"
-    },
-    {
-      "title": "MGM Grand Fire: A Story of Unheeded Warnings",
-      "link": "https://www.fireengineering.com/fire-safety/fire-suppression-systems/mgm-grand-fire-a-story-of-unheeded-warnings/",
-      "source": "Fire Engineering",
-      "date": "2026-12-24T11:38:00.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Three Killed, Three Injured in TX Warehouse Collapse",
-      "link": "https://www.fireengineering.com/technical-rescue/structural-collapse/three-killed-thee-injured-in-tx-warehouse-collapse/",
-      "source": "Fire Engineering",
-      "date": "2026-12-24T11:16:09.000Z",
       "category": "news"
     },
     {
@@ -317,38 +373,10 @@
       "category": "news"
     },
     {
-      "title": "Pa. FDs merge to form one regional emergency services organization",
-      "link": "https://www.firerescue1.com/fire-department-management/pa-fds-merge-to-form-one-regional-emergency-services-organization",
-      "source": "FireRescue1",
-      "date": "2026-12-21T15:31:41.000Z",
-      "category": "news"
-    },
-    {
       "title": "McClure, PA, Officials Select New Fire Departments to Handle Calls in Borough",
       "link": "https://www.firehouse.com/careers-education/news/55426443/mcclure-pa-officials-select-new-fire-departments-to-handle-calls-in-borough",
       "source": "Firehouse",
       "date": "2026-12-21T14:47:58.000Z",
-      "category": "news"
-    },
-    {
-      "title": "S.D. FD extends free EMS for county through 2027",
-      "link": "https://www.firerescue1.com/fire-based-ems/s-d-fd-extends-free-ems-for-county-through-2027",
-      "source": "FireRescue1",
-      "date": "2026-12-21T14:34:09.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Md. county plans to move medic units from firehouses as chief disputes decision",
-      "link": "https://www.firerescue1.com/fire-ems/md-county-plans-to-move-medic-units-from-firehouses-as-chief-disputes-decision",
-      "source": "FireRescue1",
-      "date": "2026-12-21T14:18:13.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Mich. deputies critically wounded in shooting during welfare check",
-      "link": "https://www.firerescue1.com/violence-against-first-responders/mich-deputies-critically-wounded-in-shooting-during-welfare-check",
-      "source": "FireRescue1",
-      "date": "2026-12-21T13:11:17.000Z",
       "category": "news"
     },
     {
@@ -401,38 +429,10 @@
       "category": "news"
     },
     {
-      "title": "Four Norwich, CT, Volunteer Fire Chiefs Won't Appeal Court Ruling Against Them",
-      "link": "https://www.firehouse.com/leadership/video/55425813/four-norwich-ct-fire-chiefs-wont-appeal-court-ruling-against-them",
-      "source": "Firehouse",
-      "date": "2026-12-17T13:44:16.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Roseville, MI, Firefighters Getting New SCBAs",
-      "link": "https://www.firehouse.com/safety-health/scba-accessories/news/55425876/roseville-mi-firefighters-getting-new-scbas",
-      "source": "Firehouse",
-      "date": "2026-12-17T09:52:00.000Z",
-      "category": "news"
-    },
-    {
       "title": "BRINC Announces RoboSwap Nest for Responder Drone, Removing the Need to Charge your DFR Drone",
       "link": "https://www.firerescue1.com/fire-products/drones/brinc-announces-roboswap-nest-for-responder-drone-removing-the-need-to-charge-your-dfr-drone",
       "source": "FireRescue1",
       "date": "2026-12-16T18:12:29.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Regionalizing Fire Service May be Option in Pinellas County, FL",
-      "link": "https://www.firehouse.com/careers-education/news/55425597/regionalizing-fire-service-may-be-option-in-pinellas-county-fl",
-      "source": "Firehouse",
-      "date": "2026-12-16T16:37:35.000Z",
-      "category": "news"
-    },
-    {
-      "title": "Jackson, MI, Fire Chief Wants 14 New Firefighters, Voices Concerns for Vacant Building Ordinance",
-      "link": "https://www.firehouse.com/careers-education/video/55425234/jackson-mi-fire-chief-wants-14-new-firefighters-voices-concerns-for-vacant-building-ordinance",
-      "source": "Firehouse",
-      "date": "2026-12-16T14:40:35.000Z",
       "category": "news"
     },
     {
